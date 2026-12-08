@@ -1,0 +1,227 @@
+---
+import Base from '../layouts/Base.astro';
+import Margin from '../components/Margin.astro';
+
+/**
+ * The talking-points material, reframed: each finding stated as a lesson about
+ * delegated authority, with what it costs a standard that ignores it.
+ *
+ * Deliberately unadvertised, like the talking-points page and the Digital
+ * Estate Standards section: nothing links here, the page sets noindex, and
+ * astro.config.mjs keeps it out of the sitemap. Listing a page while asking
+ * crawlers not to index it says two different things.
+ *
+ * Argument, not sourced law, so it stays outside /research/. Every figure is
+ * computed from the published Digital Estate Roles and Death Notification
+ * data; the citations live on the research pages, and the full specification
+ * argument lives in the advisory layer at
+ * /research/digital-estate-standards/standards/.
+ */
+const lessons = [
+  {
+    n: '1',
+    title: 'The role is the durable abstraction. The document is not.',
+    gloss: 'Counting countries rather than jurisdictions is what makes the contrast visible.',
+    body: 'Legal systems agree on who may act far more than they agree on what proves it. “Personal representative of the deceased” carries near-universal meaning; the paper that establishes it varies by jurisdiction, and sometimes there is no paper at all.',
+    rows: [
+      ['conservator of the estate', '65', '23'],
+      ['executor', '62', '26'],
+      ['health-care agent', '54', '16'],
+      ['digital-assets fiduciary', '34', '4'],
+      ['online-tool designee', '31', '2'],
+    ],
+    also: 'The artefacts diverge where the roles do not. Idaho is the only place in the set where a trustee can hold court-issued letters; every Uniform Trust Code state expects a certification the trustee signs about themselves. Same role, incompatible evidence.',
+    impact: 'Bind to the asserted role, not to a document type. A schema whose primary key is the credential format is a schema that has to be re-cut for every jurisdiction it enters. A role vocabulary cut once reaches twenty-six countries; a role invented for digital assets reaches two.',
+  },
+  {
+    n: '2',
+    title: 'Authority is a property of an instrument, not of a jurisdiction.',
+    gloss: 'The statute books disagree with themselves, which is worse than disagreeing with each other.',
+    body: 'Durability — whether a power survives the principal losing capacity — is the obvious example, and it is a minority rule reached by three different routes, including Louisiana, where it arrives as a contract term you opt out of.',
+    also: 'Arizona answers the question twice and oppositely in one code: a health-care power is durable by definition, a financial one is opt-in, and a third section seals the two apart so nothing arbitrates between them.',
+    impact: 'Any country-level flag for a property like this is wrong on the day it ships. These belong on the instrument, carried per-grant and evaluated per-decision — which is an argument for a decision point that can see the instrument, not a lookup table compiled at design time.',
+  },
+  {
+    n: '3',
+    title: 'One event, many legal effects. The effect is not in the event.',
+    gloss: 'The cleanest division of labour available between a signal and a decision.',
+    body: 'A court appoints a conservator over someone who already granted a power of attorney. In Virginia the agency continues. In West Virginia and Kentucky it terminates. In Missouri the court allocates between them. In Nebraska and Kansas the conservator inherits the power to revoke. In Iowa the power is suspended and later revived.',
+    also: 'One fact, six consequences, selected by the law of the principal’s domicile and the date.',
+    impact: 'An event family must transmit what happened and refuse to encode what it means. The consequence is a policy evaluation against jurisdiction and as-at date, which is a different call to a different component. Any design that folds the two together is correct in exactly one state.',
+  },
+  {
+    n: '4',
+    title: 'Recognition is nearly universal. Obligation is nearly absent.',
+    gloss: 'The heart of it, and the part no protocol can supply by itself.',
+    body: 'Almost every system in the set recognises a delegation. Almost none of them obliges a counterparty to honour one.',
+    points: [
+      'France is the only jurisdiction that compels the platform: every provider of an online public communication service must tell users what happens to their data on death and let them nominate someone.',
+      'Idaho compels the other side — any person asked to accept any substitute decision-making document — and bars the commonest refusal outright. Broadest duty in the dataset.',
+      'The US digital-assets act gives a custodian sixty days, but only one kind of business, on one kind of request.',
+      'Everywhere else, online tools are recognised where custodians choose to offer them.',
+    ],
+    impact: 'A status endpoint with no duty to consult it is unenforceable; a duty to consult with nowhere to look is unanswerable. Standards can specify the endpoint, the query and the receipt. Only law supplies the duty — so the useful thing to specify is the evidence that a duty was discharged, ready for the jurisdictions that impose one.',
+  },
+  {
+    n: '5',
+    title: 'Absence of a signal proves nothing, and the law says so.',
+    gloss: 'The most common modelling error in the set, and statute refuses to support it.',
+    body: 'Eleven of the fifty jurisdictions that record it require registration before a power may be used — and the split does not follow legal family. England and Wales, Scotland, Ireland, Singapore, Japan, Korea, Denmark, Finland, France and Italy require a filing step; most US states, the Australian states, the Canadian provinces and the Netherlands do not.',
+    also: 'The shared flaw is that failure to register affects neither the document’s validity nor a revocation’s. So a relying party who searches and finds nothing has learned nothing — about the world, at least. It has learned something about the registry.',
+    impact: 'A quiet stream is not “authority unchanged”. Negative results need explicit semantics — searched, found nothing, and here is what that is worth in this jurisdiction — and freshness has to be a first-class field rather than an operational assumption.',
+  },
+  {
+    n: '6',
+    title: 'Delivery is sometimes constitutive, not informative.',
+    gloss: 'This inverts the usual relationship between a system and the facts it reports.',
+    body: 'Iowa forfeits the right to control remains on a murder charge only once those charges are “known to a third party”, and ranks an agent above a guardian only while that is “known to the health care provider”.',
+    also: 'In those cases the signal does not report a change that already happened. The signal is what makes it happen.',
+    impact: 'Acknowledgement stops being reliability engineering and becomes evidence of a legal fact. Receipts have to be durable, attributable and retrievable long after the stream is gone — which is a retention and audit requirement, not a delivery guarantee.',
+  },
+  {
+    n: '7',
+    title: 'The hard questions are about who is obliged to speak, not about transport.',
+    gloss: 'The arithmetic defeats the obvious transmitter before any protocol is chosen.',
+    body: 'Death propagates automatically inside government in 49 of 65 jurisdictions. Reaching the private sector: 12 yes, 15 limited, 12 no, and 26 not yet recorded. Across every mapped step: 247 push, 92 pull — and 66 family.',
+    also: 'Iowa forfeits the right to control remains at forty hours, while 43 of the 53 recorded registration deadlines exceed forty hours. The civil registry is not merely slower than the deadline; it is not required to know yet. So for the hardest deadline in the data the registry cannot be the transmitter at all, whatever the transport.',
+    impact: 'Choosing push over poll does not reach this. The signal would have to originate upstream, at pronouncement or medical certification — different actors, with a duty running to the registrar and to nobody else. That is a governance decision wearing protocol clothes, and the ask is admission to an existing statutory scheme rather than a new pipe.',
+  },
+  {
+    n: '8',
+    title: 'The family is currently the integration layer.',
+    gloss: 'Worth stating plainly, because it is the thing being replaced.',
+    body: 'A death reaches the tax authority by machine and the bank by a bereaved person carrying a folder of certified copies. 102 of 223 mapped steps have no stated deadline at all.',
+    impact: 'Every design decision above has a human cost attached that is easy to lose in the modelling. The measure of success is not coverage of a vocabulary; it is how many of those 66 family-carried steps stop being family-carried.',
+  },
+];
+
+const caveats = [
+  ['Coverage is uneven, and the data says so.', 'Several features are recorded for a subset. The honest phrasing is “24 of the 36 that record it”, never “two thirds of the world”.'],
+  ['Not legal advice.', 'Every citation carries a retrieval date, because this moves — and law in force is not law enacted. Idaho’s statute book currently carries today’s regime and its 2027 replacement side by side.'],
+  ['Some texts are translations.', 'Korea’s is the official publisher’s English, which states on its own pages that it is “neither official nor legally effective”. The Korean governs.'],
+  ['The gaps are written down.', 'The notification research logs 389 open gaps across its 65 jurisdictions. That is deliberate: what was not verified is recorded rather than smoothed over.'],
+];
+---
+<Base
+  title="Delegated authority — lessons"
+  description="What 62 jurisdictions of delegated-authority law teach about modelling it, and what each lesson costs a standard that ignores it."
+  noindex
+>
+  <div class="wrap">
+    <div class="plate">
+      <div class="grid">
+        <Margin
+          label="Lessons"
+          notes={[
+            { note: 'Eight lessons, each with the evidence under it and the cost of ignoring it.' },
+            { note: 'Argument, not sourced law — which is why this sits outside /research/. The citations live on the research pages.', tone: 'aside' },
+          ]}
+        />
+        <div>
+          <h1>What delegated authority teaches</h1>
+          <p class="lede">
+            Drawn from <a href="/research/digital-estate-roles/">Digital Estate Roles</a>
+            (62 jurisdictions, 26 countries) and
+            <a href="/research/death-notification/">Death Notification</a> (65 jurisdictions).
+            Every figure is computed from the published data. The specification argument this
+            points at lives in
+            <a href="/research/digital-estate-standards/standards/">the standards landscape</a>.
+          </p>
+          <p class="say">
+            The law of delegated authority is old, near-universal and remarkably consistent about
+            <em>who</em> may act. It is almost silent on whether anyone must listen. We built
+            recognition without obligation, and then bolted digital onto it in two countries.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    {lessons.map((l) => (
+      <section class="band">
+        <div class="grid">
+          <Margin label={l.n} notes={[{ note: l.gloss, tone: 'aside' }]} />
+          <div class="body plain">
+            <h2>{l.title}</h2>
+            <p>{l.body}</p>
+            {l.rows && (
+              <table>
+                <thead>
+                  <tr><th>role</th><th>jurisdictions</th><th>countries</th></tr>
+                </thead>
+                <tbody>
+                  {l.rows.map((r) => (
+                    <tr><td>{r[0]}</td><td>{r[1]}</td><td><strong>{r[2]}</strong></td></tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
+            {l.points && <ul class="pts">{l.points.map((p) => <li>{p}</li>)}</ul>}
+            {l.also && <p>{l.also}</p>}
+            <p class="say"><span class="cue">For standards</span> {l.impact}</p>
+          </div>
+        </div>
+      </section>
+    ))}
+
+    <section class="band">
+      <div class="grid">
+        <Margin label="Honesty" notes={[{ note: 'What the data does not support, stated before anyone asks.', tone: 'aside' }]} />
+        <div class="body plain">
+          <h2>What these lessons do not establish</h2>
+          <dl class="qa">
+            {caveats.map((c) => (
+              <>
+                <dt>{c[0]}</dt>
+                <dd>{c[1]}</dd>
+              </>
+            ))}
+          </dl>
+          <p class="say">
+            And two claims to avoid. The online-tool designee is not “rare but growing” — it is 31
+            jurisdictions in <strong>two countries</strong>, which is concentration, not spread. And
+            not every jurisdiction has an executor: civil-law systems have
+            <strong> universal succession</strong> (18 jurisdictions, 18 countries), where the heir
+            steps into the estate automatically, often with no document at all.
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<style>
+  /* Only existing tokens — three winds plus lapis, as the house palette allows. */
+  .pts { padding-left: 1.5em; }
+  .pts li { margin-bottom: .65em; }
+
+  /* The consequence line, set apart from the evidence above it. */
+  .say {
+    border-left: 2px solid var(--lapis);
+    padding-left: .9em;
+    margin: 1.1rem 0;
+    color: var(--ink-soft);
+  }
+  .cue {
+    display: inline-block;
+    margin-right: .5em;
+    font-size: .72em;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  .qa dt { font-weight: 600; margin-top: 1em; }
+  .qa dd { margin: .25em 0 0; padding-left: 0; color: var(--ink-soft); }
+
+  table th {
+    text-align: left;
+    font-size: .78em;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    font-weight: 400;
+    border-bottom: 1px solid var(--rule);
+    padding: .3em .9em .3em 0;
+  }
+  table td { padding: .32em .9em .32em 0; border-bottom: 1px solid var(--rule); }
+</style>
