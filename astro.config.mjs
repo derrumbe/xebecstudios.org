@@ -7,13 +7,17 @@ export default defineConfig({
   // Trailing slashes matter here: Ghost served /slug/ with a slash, and the
   // redirect map from mikekiser.org preserves paths exactly. Keep this.
   trailingSlash: 'always',
-  // The Digital Estate Standards section is reachable by URL but not advertised:
-  // it is unlinked from /research/ and its pages set noindex. Keep it out of the
-  // sitemap too, so we are not submitting pages we have asked not to be indexed.
-  // Remove this filter and the noindex props together when the section is announced.
+  // Some pages are reachable by URL but not advertised: unlinked, noindex, and
+  // kept out of the sitemap, so we are not submitting pages we have asked not to
+  // be indexed. Remove a path from here and its noindex prop together, when and
+  // if that page is announced.
+  //   /research/digital-estate-standards/   the advisory section
+  //   /delegated-authority-talking-points/  prep notes for a podcast appearance
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/research/digital-estate-standards/'),
+      filter: (page) =>
+        !page.includes('/research/digital-estate-standards/') &&
+        !page.includes('/delegated-authority-talking-points/'),
     }),
   ],
   build: { format: 'directory' },
