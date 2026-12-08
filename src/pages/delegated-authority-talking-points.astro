@@ -1,0 +1,261 @@
+---
+import Base from '../layouts/Base.astro';
+import Margin from '../components/Margin.astro';
+
+/**
+ * Prep notes for a 15-minute guest spot on delegated authority.
+ *
+ * Deliberately unadvertised: nothing links here, the page sets noindex, and
+ * astro.config.mjs keeps it out of the sitemap — the same three-part treatment
+ * the Digital Estate Standards section gets, for the same reason. Listing a
+ * page while asking crawlers not to index it says two different things.
+ *
+ * This is argument and performance, not sourced law, so it stays out of
+ * /research/ and says so in its own lede. The figures are computed from the
+ * published Digital Estate Roles and Death Notification data; the research
+ * pages are where the citations live.
+ */
+const beats = [
+  {
+    n: '1',
+    mins: '~2 min',
+    title: 'Open with the asymmetry',
+    gloss: 'Counting countries, not jurisdictions. The contrast is the whole episode in one table.',
+    line: 'We didn’t fail to invent a digital executor. We already had an executor in twenty-six countries and declined to let them in.',
+    rows: [
+      ['conservator of the estate', '65', '23'],
+      ['executor', '62', '26'],
+      ['health-care agent', '54', '16'],
+      ['digital-assets fiduciary', '34', '4'],
+      ['online-tool designee', '31', '2'],
+    ],
+  },
+  {
+    n: '2',
+    mins: '~2 min',
+    title: 'Delegated authority is not one thing',
+    gloss: 'The defaults disagree, and they disagree inside single statute books.',
+    line: 'You can’t ask whether a power of attorney is durable in Arizona. The statute book’s answer is “which one?”',
+    points: [
+      'Durability — whether a power survives the principal losing capacity — is a minority rule. Three different routes reach it, including Louisiana, where it arrives as a contract term you opt out of.',
+      'Arizona answers the question twice and oppositely in one code: a health-care power is durable by definition, a financial one is opt-in, and a third section seals the two apart so nothing arbitrates between them.',
+      'The transferable lesson: durability is a fact about an instrument, not about a jurisdiction. Model it as a country-level flag and you have already lost.',
+    ],
+  },
+  {
+    n: '3',
+    mins: '~3 min',
+    title: 'The part nobody built: obligation',
+    gloss: 'The heart of it. Recognition is nearly universal; obligation is nearly absent.',
+    line: 'Two jurisdictions have decided that a delegation someone can simply ignore isn’t really a delegation. France leaned on the platform; Idaho leaned on whoever is holding the counter.',
+    points: [
+      'France is the only jurisdiction that compels the platform: every provider of an online public communication service must tell users what happens to their data on death and let them nominate someone.',
+      'Idaho compels the other side — any person asked to accept any substitute decision-making document — and bars the commonest refusal outright. Broadest duty in the whole dataset.',
+      'The US digital-assets act gives a custodian 60 days, but only one kind of business, on one kind of request.',
+      'Everywhere else, online tools are recognised where custodians choose to offer them.',
+    ],
+  },
+  {
+    n: '4',
+    mins: '~3 min',
+    title: 'The registers exist and point the wrong way',
+    gloss: 'The most actionable gap in the set, and the proof it is solvable.',
+    line: 'Austria proves the hard part is solvable. They just solved it for organs.',
+    points: [
+      'Registration before use: 11 of the 50 jurisdictions that record it — and the split does not follow legal family. England and Wales, Scotland, Ireland, Singapore, Japan, Korea, Denmark, Finland, France and Italy require a filing step; most US states, the Australian states, the Canadian provinces and the Netherlands do not.',
+      'The shared flaw: failure to register affects neither the document’s validity nor a revocation’s. So a relying party who searches and finds nothing has learned nothing.',
+      'Austria has every component an evidence layer needs — a register with legal effect, a mandatory consultation before an irreversible act, minimised disclosure, an audit trail — and wired it to organ donation, leaving the register that actually creates representation authority closed to the people who must rely on it.',
+      'Switzerland assembled the same mechanism for authority, and left the counterparty a door.',
+    ],
+  },
+  {
+    n: '5',
+    mins: '~3 min',
+    title: 'Pivot to notification: the same problem, seen twice',
+    gloss: 'Seven stages: pronounce, certify, register, certificate, government, private, public.',
+    line: 'A death reaches the tax authority by machine and the bank by a bereaved person with a folder of certified copies. The grieving family is a transport layer.',
+    points: [
+      '49 of 65 jurisdictions propagate a death automatically inside government. The state tells itself.',
+      'Reaching the private sector: 12 yes, 15 limited, 12 no — and 26 not yet recorded. Banks, insurers and platforms are mostly left to find out.',
+      'Who carries the signal, across every mapped step: 247 push, 92 pull — and 66 family.',
+      '102 of 223 steps have no stated deadline at all.',
+      'Tie it together: in both halves the fact is established cleanly, and then nobody is obliged to act on it.',
+    ],
+  },
+  {
+    n: '6',
+    mins: '~2 min',
+    title: 'Close: what you would ask a standards body for',
+    gloss: 'Three asks, in order of how much they buy.',
+    line: 'We don’t need new law to know who you chose. We need somewhere to look it up, and somebody obliged to look.',
+    points: [
+      'Bind to the roles that already exist. “Holder is the personal representative of X” has near-universal legal meaning across twenty-odd countries. A role invented for digital assets has meaning in two.',
+      'Bind to the assertion, not the artefact. The documents vary wildly where the roles do not — Idaho is the only place in the set where a trustee can hold court-issued letters, while every Uniform Trust Code state expects a certification the trustee signs themselves.',
+      'The missing layer is a status check with a duty to consult it. A status endpoint is useless without a duty to consult; a duty to consult is unenforceable without somewhere to look. Missouri built the second half. Austria built both and pointed them at organs.',
+    ],
+  },
+];
+
+const reserves = [
+  ['Surely small estates are the easy case?', 'A hundredfold spread in the threshold — and the claim that every US state offers an affidavit route was never true. New York’s runs through the Surrogate’s Court; Maryland’s small estate is an administration.'],
+  ['Is anything moving?', 'Supported decision-making is the newest idea in the set: true in 24 of the 36 jurisdictions that record it, and thirteen US states have it while the uniform model layer does not. States are outpacing the uniform acts.'],
+  ['Does the authority end cleanly?', 'Divorce, death, incapacity: the same event ends an authority in one state, preserves it in another, and in Kentucky does both at once.'],
+  ['Is the law settled?', 'Law in force is not law enacted. Idaho’s statute book currently carries today’s regime and its 2027 replacement side by side.'],
+];
+---
+<Base
+  title="Delegated authority — talking points"
+  description="Prep notes for a 15-minute guest spot on what the Digital Estate Roles and Death Notification research shows about delegated authority."
+  noindex
+>
+  <div class="wrap">
+    <div class="plate">
+      <div class="grid">
+        <Margin
+          label="Prep notes"
+          notes={[
+            { note: '15 minutes, as a guest, with a host interrupting. Six beats and a reserve bench.' },
+            { note: 'Argument and performance, not sourced law — which is why this sits outside /research/. The citations live on the research pages.', tone: 'aside' },
+          ]}
+        />
+        <div>
+          <h1>Delegated authority</h1>
+          <p class="lede">
+            Talking points drawn from
+            <a href="/research/digital-estate-roles/">Digital Estate Roles</a> (62 jurisdictions,
+            26 countries) and <a href="/research/death-notification/">Death Notification</a>
+            (65 jurisdictions). Every figure here is computed from the published data.
+          </p>
+          <p class="say">
+            The law of delegated authority is old, near-universal and remarkably consistent — and
+            almost none of it obliges anyone to <em>honour</em> the delegation. We built recognition
+            without obligation, and then bolted digital onto it in two countries.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    {beats.map((b) => (
+      <section class="band">
+        <div class="grid">
+          <Margin label={`${b.n} · ${b.mins}`} notes={[{ note: b.gloss, tone: 'aside' }]} />
+          <div class="body plain">
+            <h2>{b.title}</h2>
+            {b.rows && (
+              <table>
+                <thead>
+                  <tr><th>role</th><th>jurisdictions</th><th>countries</th></tr>
+                </thead>
+                <tbody>
+                  {b.rows.map((r) => (
+                    <tr><td>{r[0]}</td><td>{r[1]}</td><td><strong>{r[2]}</strong></td></tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
+            {b.points && (
+              <ul class="pts">
+                {b.points.map((p) => <li>{p}</li>)}
+              </ul>
+            )}
+            <p class="say"><span class="cue">Line</span> {b.line}</p>
+          </div>
+        </div>
+      </section>
+    ))}
+
+    <section class="band">
+      <div class="grid">
+        <Margin label="Reserves" notes={[{ note: 'If the host pushes, or a beat runs short.', tone: 'aside' }]} />
+        <div class="body plain">
+          <h2>If the host pushes</h2>
+          <dl class="qa">
+            {reserves.map((r) => (
+              <>
+                <dt>{r[0]}</dt>
+                <dd>{r[1]}</dd>
+              </>
+            ))}
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="grid">
+        <Margin label="Caveats" notes={[{ note: 'Say these before the host finds them.', tone: 'aside' }]} />
+        <div class="body plain">
+          <h2>Have ready</h2>
+          <ul class="pts">
+            <li>
+              <strong>Coverage is uneven and the data says so.</strong> Several features are recorded
+              for a subset — the honest phrasing is “24 of the 36 that record it,” never “two thirds
+              of the world.”
+            </li>
+            <li><strong>Not legal advice</strong>, and every citation carries a retrieval date, because this moves.</li>
+            <li>
+              <strong>Some texts are translations.</strong> Korea’s is the official publisher’s
+              English, which states on its own pages that it is “neither official nor legally
+              effective” — the Korean governs.
+            </li>
+            <li>
+              <strong>The notification research logs 389 open gaps</strong> across the 65
+              jurisdictions. That is deliberate: what was not verified is written down rather than
+              smoothed over.
+            </li>
+          </ul>
+          <h2>Two things not to say</h2>
+          <ul class="pts">
+            <li>
+              Don’t call the online-tool designee “rare but growing.” It is 31 jurisdictions in
+              <strong> two countries</strong> — concentration, not spread.
+            </li>
+            <li>
+              Don’t say every jurisdiction has an executor. Civil-law systems have
+              <strong> universal succession</strong> (18 jurisdictions, 18 countries): the heir steps
+              into the estate automatically, often with no document at all. A different mechanism,
+              and a good twenty seconds if the host bites.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<style>
+  /* Only existing tokens — three winds plus lapis, as the house palette allows. */
+  .pts { padding-left: 1.5em; }
+  .pts li { margin-bottom: .65em; }
+
+  /* A line meant to be said aloud, set apart from the briefing around it. */
+  .say {
+    border-left: 2px solid var(--lapis);
+    padding-left: .9em;
+    margin: 1.1rem 0;
+    color: var(--ink-soft);
+  }
+  .cue {
+    display: inline-block;
+    margin-right: .5em;
+    font-size: .72em;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  .qa dt { font-weight: 600; margin-top: 1em; }
+  .qa dd { margin: .25em 0 0; padding-left: 0; color: var(--ink-soft); }
+
+  table th {
+    text-align: left;
+    font-size: .78em;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    font-weight: 400;
+    border-bottom: 1px solid var(--rule);
+    padding: .3em .9em .3em 0;
+  }
+  table td { padding: .32em .9em .32em 0; border-bottom: 1px solid var(--rule); }
+</style>
