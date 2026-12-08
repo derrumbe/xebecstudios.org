@@ -154,7 +154,7 @@
       "jurisdictions/kr-national.json"
      ],
      "country": "kr",
-     "note": "Civil Act roles only. Korea has no grant of representation: inheritance commences by death and vests in the heir. The 2011 amendment (Act No. 10429) replaced incompetency declarations with a three-tier court guardianship — adult, limited and specific — plus a voluntary guardianship contract. Statutory text is the Korea Legislation Research Institute English translation; the Korean original governs.",
+     "note": "Civil Act roles only. Korea has no grant of representation: inheritance commences by death and vests in the heir. The 2011 amendment (Act No. 10429) replaced incompetency declarations with a three-tier court guardianship — adult, limited and specific — plus a voluntary guardianship contract. Statutory text is the Korea Legislation Research Institute English translation, which states on its own pages that translations “are for reference only, and are neither official nor legally effective”; the Korean original governs.",
      "label": "South Korea",
      "shortLabel": "South Korea"
     }
@@ -1105,7 +1105,7 @@
     "jurisdictions/kr-national.json"
    ],
    "country": "kr",
-   "note": "Civil Act roles only. Korea has no grant of representation: inheritance commences by death and vests in the heir. The 2011 amendment (Act No. 10429) replaced incompetency declarations with a three-tier court guardianship — adult, limited and specific — plus a voluntary guardianship contract. Statutory text is the Korea Legislation Research Institute English translation; the Korean original governs.",
+   "note": "Civil Act roles only. Korea has no grant of representation: inheritance commences by death and vests in the heir. The 2011 amendment (Act No. 10429) replaced incompetency declarations with a three-tier court guardianship — adult, limited and specific — plus a voluntary guardianship contract. Statutory text is the Korea Legislation Research Institute English translation, which states on its own pages that translations “are for reference only, and are neither official nor legally effective”; the Korean original governs.",
    "label": "South Korea",
    "shortLabel": "South Korea"
   },
