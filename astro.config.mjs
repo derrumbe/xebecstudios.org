@@ -13,11 +13,15 @@ export default defineConfig({
   // if that page is announced.
   //   /research/digital-estate-standards/   the advisory section
   //   /delegated-authority-talking-points/  prep notes for a podcast appearance
+  //   /delegated-authority-lessons/         the same material as lessons
+  //   /delegated-authority-standards-notes/ those lessons aimed at the specs
   integrations: [
     sitemap({
       filter: (page) =>
         !page.includes('/research/digital-estate-standards/') &&
-        !page.includes('/delegated-authority-talking-points/'),
+        !page.includes('/delegated-authority-talking-points/') &&
+        !page.includes('/delegated-authority-lessons/') &&
+        !page.includes('/delegated-authority-standards-notes/'),
     }),
   ],
   build: { format: 'directory' },

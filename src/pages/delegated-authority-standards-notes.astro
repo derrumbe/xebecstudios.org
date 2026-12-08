@@ -1,0 +1,303 @@
+---
+import Base from '../layouts/Base.astro';
+import Margin from '../components/Margin.astro';
+
+/**
+ * The same lessons, aimed at the specifications that would have to carry them:
+ * AAuth, Mission-Bound Authorization, UMA 2.0 and UMA for Agents, Shared
+ * Signals, AuthZen, eKYC/IDA Authority, VC and Status List.
+ *
+ * Deliberately unadvertised, like its two siblings: nothing links here, the
+ * page sets noindex, and astro.config.mjs keeps it out of the sitemap.
+ *
+ * Argument, not sourced law, so it stays outside /research/. The full survey —
+ * with the ten conformance tests, the status table and the citations — is the
+ * advisory document at /research/digital-estate-standards/standards/, and this
+ * page is a reading of it rather than a replacement. SPECIFICATION STATUS IS
+ * NOT RESTATED HERE ON PURPOSE: those lines were verified 14 October 2026 (the
+ * Mission drafts 2 November) and they date within months. Send a reader to the
+ * advisory page for status, and re-verify against IETF Datatracker, the OpenID
+ * Foundation and W3C before citing any of it.
+ */
+const demands = [
+  ['Valid but not effective', 'Three distinct states, not one. Not yet registered — eleven jurisdictions require a filing step before a power may be used. Not yet created — Singapore’s registration is constitutive, so there is nothing to issue at signing. And suspended mid-life, which Iowa and Utah both require, with an explicit route back.'],
+  ['No issuer at all', 'In 17 countries the heirs hold the estate from the moment of death by operation of law. Nobody declares anything, so there is no authority to designate and no credential to present.'],
+  ['The relying party as author', 'West Virginia has the clinician select the surrogate; Iowa has the physician co-sign. There the resource server is the author of the authority — the inversion most agent-side designs exist to prevent.'],
+  ['An as-at date on the governing law', 'The rule that decides the effect can move. A credential about a legal authority is a credential about a rule evaluated at a date, and the date is not the issuance date.'],
+  ['Lapse by silence', 'Iowa forfeits the right to control remains at forty hours. Nothing fires on silence in any of these designs; expiry is always a stamp set in advance.'],
+  ['Knowledge as the operative fact', 'Where a statute turns on something being “known to” a party, the acknowledgement is evidence of a legal fact rather than delivery telemetry.'],
+  ['Scope on the artefact', 'Kansas requires every limitation on a guardian’s authority to travel with the instrument, not sit in a policy store elsewhere.'],
+  ['Refusal with reasons', 'Eight regimes legislate a duty to accept and four enumerate the lawful grounds for refusing. A refusal is a recordable outcome with a vocabulary, not an error.'],
+  ['A prohibition, not a grant', 'Italy’s privacy code lets the deceased forbid the exercise of rights over their data. The instrument reduces what anyone may do, which most grant-shaped models cannot express at all.'],
+  ['Less proof for the chosen one', 'France prescribes documentary proof of standing for the heir and not for the person the deceased actually chose. The fallback route is the one with the paperwork.'],
+];
+
+const specs = [
+  {
+    key: 'U4A',
+    name: 'UMA for Agents',
+    who: 'Nick Gamb and Eve Maler, at u4a.ai. Nine Internet-Drafts and a running reference implementation; a proof of concept by its own description, ratified by nobody.',
+    gloss: 'The closest structural fit in the field, and the one worth reading first.',
+    fit: 'Its summary of the problem — “She isn’t online. Her policy is” — is the digital-estate thesis in four words, arrived at from the agent side rather than the mortality side. Every owner names her own authorization server, so a resource server may hold many owners each governed by an authority it was never configured against. That is the best available answer to designation without a registry.',
+    passes: [
+      'Scope on the artefact: a proof-of-possession token carrying its permissions as a claim, operation-bound and single use.',
+      'Refusal with reasons, and it is the best in the field: the authorization server must accept a decline, must end the negotiation, and must record the refusal against the terms that were declined. Terms are counter-signed and kept by both sides; the ledger is a projection of the event stream, so the audit trail cannot disagree with what happened.',
+    ],
+    breaks: [
+      'Revocation is deliberately terminal — introspection answers connection_revoked, “not an invitation to renegotiate”. Sound for its own domain and the exact opposite of a suspension that must revive. No draft contains the word suspend, reinstate, revive or dormant.',
+      'Jurisdiction appears once, as something the requesting party attests alongside a licence, not as the governing-law key. Nothing carries a date against which a rule is evaluated.',
+      'Nothing fires on silence.',
+      'The Fold in multiparty folds co-equals — shortest expiry, intersection of scopes, union of prohibitions. The law is usually a ranked ladder with fallback, and the hierarchy is the part a relying party has to evaluate.',
+      'Lineage flattens delegation on purpose: revoking the agent that introduced others revokes them with it. Legal devolution is the inverse — the predecessor’s forfeiture is precisely what vests authority in the alternate.',
+    ],
+    send: 'A suspended-and-revivable state; a ranked ladder alongside the Fold; and succession in lineage. Also that framing the work around death and incapacity rather than only agents would widen its audience considerably.',
+  },
+  {
+    key: 'Mission',
+    name: 'Mission-Bound Authorization',
+    who: 'An individual draft by McGuinness, carrying no IETF endorsement.',
+    gloss: 'A power of attorney, re-derived — apparently without starting from one.',
+    fit: 'The durable object that bounds and outlives short-lived projections is letters of office. Per-entry constraints such as a maximum amount are the small-estate ceiling, which runs from $2,000 to $208,850 across the US set. Revocation stopping further derivation without undoing completed acts is the safe harbour in all eight acceptance regimes. Delegation with a maximum depth, non-delegable by default, no entry broader than its parent — that is successor and alternate appointment.',
+    breaks: [
+      'A required expiry date. Legal authority rarely expires on a date; it ends on events.',
+      'The base lifecycle is two states. Suspension is designed, named and worked through in an appendix — suspended at 08:20, resumed at 08:30, with the server deriving nothing in between — but the companion document defining it is not published. Authorised and not established, which is a sequencing problem rather than a design one.',
+      'The mission is held server-side by the issuing authorization server, its only issuer. For the seventeen countries where authority arises by operation of law there is no issuer to hold anything.',
+    ],
+    send: 'Test one. A suspended-and-revivable state is not an edge case; it is Iowa’s and Utah’s actual rule, and it sits in the base profile’s blind spot while the extension that covers it is unpublished.',
+  },
+  {
+    key: 'AAuth',
+    name: 'AAuth',
+    who: 'An individual draft by Hardt, not working-group adopted, built on HTTP Message Signatures.',
+    gloss: 'Per-agent cryptographic identity, and signed requests instead of bearer tokens.',
+    fit: 'The right instinct for this problem for a reason that has nothing to do with agents. Delegated authority is held by a named party whose identity is itself the thing being checked, and a bearer token deliberately erases that. A signed request from a key bound to a specific actor is much closer to how a statute reasons about who presented themselves at the counter.',
+    breaks: [
+      'It answers who is calling, which is the question the law cares least about. Every demand above is about what that party is entitled to do, under which jurisdiction, as at which date — none of which a per-agent credential addresses.',
+      'Where the authority arises by operation of law, there is no enrolment moment to bind a key at.',
+    ],
+    send: 'Nothing adversarial. The useful observation is compositional: AAuth is a plausible substrate under a grant model rather than a competitor to one, and the lessons here land on whatever defines the grant.',
+  },
+  {
+    key: 'UMA 2.0',
+    name: 'UMA 2.0',
+    who: 'Kantara Recommendations from 2018, with modest deployment.',
+    gloss: 'The only mainstream standard built for an owner who is not there.',
+    fit: 'Every OAuth-shaped flow assumes the resource owner is present to approve. The digital-estate case is the one where they are permanently not. UMA has a requesting party who is not the owner, policy set at the authorization server in advance, and a claims-gathering step in which the server demands claims before issuing a token — structurally, “prove you are the personal representative”.',
+    breaks: [
+      'The absent-owner property is never named as such, so the people who most need it do not find it.',
+      'Policy set in advance still requires the owner to have acted in advance.',
+    ],
+    send: 'That the absent-owner property is the right foundation for the post-mortem case, and deserves saying out loud in those terms.',
+  },
+  {
+    key: 'SSF',
+    name: 'Shared Signals, CAEP and RISC',
+    who: 'The OpenID Foundation. Final as of September 2025.',
+    gloss: 'The transport is reusable. The event sets are not, and should not be expected to be.',
+    fit: 'Push delivery, a stream model and an acknowledgement are exactly what the transitions need — death, a capacity finding, a court appointment, and the suspensions and reinstatements that follow.',
+    breaks: [
+      'The sets that exist were written for other subjects: access continuity, account compromise. None is about the legal status of a person or the authority others hold over their affairs. So the ask is a new event set as a peer to the others, not a change to one.',
+      'The stream is unidirectional, while Kansas requires a refusal to travel back to the issuing court. Some flows need a second stream with the authority as receiver.',
+      'There is no subject-identifier format for “the person named on this death certificate”, and correlating a deceased person across a registry and a platform is the exact privacy hazard the framework’s own documents flag.',
+      'The forty-hour problem: 43 of 53 recorded registration deadlines exceed forty hours, so the registry is structurally too early to be the transmitter for the hardest deadline in the data. That is a governance question, not a transport one.',
+    ],
+    send: 'The event set itself, plus the four framework-level points: constitutive delivery, the reverse channel, the absent-signal semantics, and a subject identifier that does not exist.',
+  },
+  {
+    key: 'AuthZen',
+    name: 'AuthZen',
+    who: 'The OpenID Foundation. The Authorization API reached Final; the request-and-approval profile is a working-group draft.',
+    gloss: 'Where “what does this mean here, today” is supposed to be answered.',
+    fit: 'The cleanest division of labour available. The event carries the fact; an externalised decision point evaluates it against jurisdiction and as-at date. One court appointment with six consequences across seven states is unresolvable at the event layer and perfectly ordinary at the decision layer.',
+    breaks: [
+      'A decision call is only as good as the inputs it is given, and the governing-law key plus as-at date is not something the surrounding specifications currently supply.',
+      'A reasoned refusal has to be a first-class response with a vocabulary behind it, not a deny with a log line.',
+    ],
+    send: 'Tests seven and eight. A decision API is where a scoped grant and a reasoned refusal would actually be evaluated and returned.',
+  },
+  {
+    key: 'IDA',
+    name: 'eKYC/IDA, and the Authority work',
+    who: 'The OpenID Foundation. Identity Assurance is Final; the Authority claims extension is a working-group draft in its own repository.',
+    gloss: 'The closest existing fit for proof of standing.',
+    fit: 'The evidence metadata is already close to the proof-of-standing problem, and the vouch type maps onto a third party attesting to someone’s standing — which is how a good deal of this works in practice. The Authority work is explicitly about acting on behalf of persons and legal entities.',
+    breaks: [
+      'France prescribes documentary proof for the heir and none for the person the deceased chose, so the richest evidence model attaches to the fallback route rather than the chosen one.',
+      'Where the relying party is the author of the authority, evidence framed as something the subject presents is the wrong shape.',
+    ],
+    send: 'Tests three and six, and that the proof-of-standing table in the reference is a ready-made set of cases to profile against.',
+  },
+  {
+    key: 'VC',
+    name: 'Verifiable Credentials and Status List',
+    who: 'W3C Recommendations; SD-JWT VC is on the IETF track.',
+    gloss: 'The portable assertion, where an issuer exists.',
+    fit: 'The container and the revocation mechanism are both settled, and selective disclosure matters here more than usual: proof of standing routinely over-discloses a family’s private affairs to a counterparty who needs one fact.',
+    breaks: [
+      'A credential about a legal authority is a credential about a rule with an as-at date, and status is modelled as a binary rather than as a rule evaluated at a time.',
+      'None of the three not-currently-effective states has a representation.',
+      'For roughly a third of the set there is no issuer at all, which no credential format can paper over.',
+    ],
+    send: 'Test four, and the honest acknowledgement that the format solves the portable case and leaves the operation-of-law case untouched.',
+  },
+];
+---
+<Base
+  title="Delegated authority — notes for emerging standards"
+  description="What 62 jurisdictions of delegated-authority law ask of AAuth, Mission-Bound Authorization, UMA for Agents, Shared Signals, AuthZen and the rest — and where each one breaks."
+  noindex
+>
+  <div class="wrap">
+    <div class="plate">
+      <div class="grid">
+        <Margin
+          label="Notes"
+          notes={[
+            { note: 'Ten demands the law makes, then eight specifications read against them.' },
+            { note: 'Argument, not sourced law. The full survey, with the citations and the status table, is the advisory document.', tone: 'aside' },
+          ]}
+        />
+        <div>
+          <h1>Notes for emerging standards</h1>
+          <p class="lede">
+            A reading of
+            <a href="/research/digital-estate-standards/standards/">the standards landscape</a>
+            against <a href="/research/digital-estate-roles/">Digital Estate Roles</a> and
+            <a href="/research/death-notification/">Death Notification</a>. The advisory document
+            carries the citations, the ten conformance tests in full, and the specification status
+            table. This page is the distilled version.
+          </p>
+          <p class="say">
+            <span class="cue">Read first</span> Specification status is not restated here. Those
+            lines were verified 14 October 2026 and they date within months — check the advisory
+            page, and re-verify against IETF Datatracker, the OpenID Foundation and W3C before
+            citing anything. The individual drafts carry no endorsement from their bodies.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <section class="band">
+      <div class="grid">
+        <Margin label="The asks" notes={[{ note: 'Each is a real statute in the reference, not a hypothetical.', tone: 'aside' }]} />
+        <div class="body plain">
+          <h2>What the law asks of any of them</h2>
+          <p>
+            The non-US cases are the interesting ones, because they tend to break the design
+            assumptions rather than stretch them: a prohibition instead of a grant, no artefact at
+            all, an authority that does not exist until a registry says so.
+          </p>
+          <dl class="qa">
+            {demands.map((d) => (
+              <>
+                <dt>{d[0]}</dt>
+                <dd>{d[1]}</dd>
+              </>
+            ))}
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    {specs.map((s) => (
+      <section class="band">
+        <div class="grid">
+          <Margin label={s.key} notes={[{ note: s.gloss, tone: 'aside' }]} />
+          <div class="body plain">
+            <h2>{s.name}</h2>
+            <p class="who">{s.who}</p>
+            <p>{s.fit}</p>
+            {s.passes && (
+              <>
+                <h3>What it already gets right</h3>
+                <ul class="pts">{s.passes.map((p) => <li>{p}</li>)}</ul>
+              </>
+            )}
+            <h3>Where the law breaks it</h3>
+            <ul class="pts">{s.breaks.map((b) => <li>{b}</li>)}</ul>
+            <p class="say"><span class="cue">Worth sending</span> {s.send}</p>
+          </div>
+        </div>
+      </section>
+    ))}
+
+    <section class="band">
+      <div class="grid">
+        <Margin label="Composition" notes={[{ note: 'The pieces mostly exist. The missing one is small.', tone: 'aside' }]} />
+        <div class="body plain">
+          <h2>How they fit together</h2>
+          <p>
+            None of this is an argument for building something new. Read against the law, the
+            division that suggests itself is unusually clean:
+          </p>
+          <ul class="pts">
+            <li><strong>U4A</strong> for the authority itself — the owner’s own authorization server, named in advance, holding terms, receipts and the connection.</li>
+            <li><strong>Shared Signals carrying a digital-estate event set</strong> for the transitions that originate outside any platform: death, a capacity finding, a court appointment, and the suspensions and reinstatements.</li>
+            <li><strong>AuthZen</strong> for evaluating what a transition means in a given jurisdiction as at a given date, since the event provably cannot carry that.</li>
+            <li><strong>eKYC/IDA evidence</strong> for proof of standing.</li>
+            <li><strong>VC and SD-JWT VC</strong> for the portable assertion where an issuer exists — with the acknowledgement that for a third of the set none does.</li>
+          </ul>
+          <p class="say">
+            The missing piece is a small event vocabulary plus the trust framework to say who may
+            transmit it. That vocabulary is specified in
+            <a href="/research/digital-estate-standards/dade-events/">the DADE event set</a>: five
+            event types rather than one per legal transition, because a court appointment has five
+            different effects across seven US states and an event named
+            <em> authority-terminated</em> would be wrong in five of them.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="grid">
+        <Margin label="Caveats" notes={[{ note: 'The limits of this reading, stated plainly.', tone: 'aside' }]} />
+        <div class="body plain">
+          <h2>What this does not establish</h2>
+          <ul class="pts">
+            <li><strong>Status dates.</strong> Verified 14 October 2026, the Mission drafts 2 November. Several documents were mid-process on those dates. Re-verify before citing.</li>
+            <li><strong>The U4A reading is a reading.</strong> All nine drafts were fetched and searched, and the quoted passages are from them — but they were not read end to end, so a mechanism could exist in a section the searches did not surface. The absence findings are whole-text string searches and are solid.</li>
+            <li><strong>Individual drafts are not consensus.</strong> The Hardt and McGuinness documents carry no endorsement from the IETF, and the U4A pages call that work a proof of concept.</li>
+            <li><strong>The notification figures are a snapshot</strong> of a dataset still growing, and nothing in the reference’s own checks can verify them. Re-derive them if anything turns on them.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<style>
+  /* Only existing tokens — three winds plus lapis, as the house palette allows. */
+  .pts { padding-left: 1.5em; }
+  .pts li { margin-bottom: .65em; }
+
+  .who { color: var(--ink-faint); font-size: .92em; margin-top: -.3em; }
+
+  h3 {
+    font-size: .8em;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    font-weight: 400;
+    margin: 1.4em 0 .4em;
+  }
+
+  /* The thing to take away, set apart from the analysis above it. */
+  .say {
+    border-left: 2px solid var(--lapis);
+    padding-left: .9em;
+    margin: 1.1rem 0;
+    color: var(--ink-soft);
+  }
+  .cue {
+    display: inline-block;
+    margin-right: .5em;
+    font-size: .72em;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  .qa dt { font-weight: 600; margin-top: 1em; }
+  .qa dd { margin: .25em 0 0; padding-left: 0; color: var(--ink-soft); }
+</style>
