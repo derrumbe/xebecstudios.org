@@ -1,0 +1,1017 @@
+{
+ "jurisdiction": "ee-national",
+ "name": "Estonia",
+ "country": "ee",
+ "legalSystem": "civil law",
+ "note": "Estonian national law: Pärimisseadus, Tsiviilseadustiku üldosa seadus, Perekonnaseadus, Võlaõigusseadus, Isikuandmete kaitse seadus, the 2024 Act on procurement, handling and transplantation of cells, tissues and organs, and Kalmistuseadus. Cited from the official English translations published by Riigi Teataja alongside the Estonian text; the Estonian governs. Each citation URL names a dated version of a translation rather than a perpetual address, and the Law of Succession Act translation read here is marked valid to 31 December 2026.",
+ "citations": [
+  {
+   "id": "ee-pars-4",
+   "cite": "Pärimisseadus § 4(1)",
+   "title": "Transfer of estate to successor",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "Upon the opening of a succession, the estate transfers to a successor."
+  },
+  {
+   "id": "ee-pars-118",
+   "cite": "Pärimisseadus § 118(1)",
+   "title": "Procedure for acceptance or renunciation",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "If a successor does not renounce the succession within the term provided for in § 119 of this Act, the successor shall be deemed to have accepted the succession."
+  },
+  {
+   "id": "ee-pars-119",
+   "cite": "Pärimisseadus § 119(1)",
+   "title": "Term for renunciation",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "The term for renunciation is three months."
+  },
+  {
+   "id": "ee-pars-130",
+   "cite": "Pärimisseadus § 130(1)",
+   "title": "Transfer of rights and obligations of bequeather",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "With the acceptance of a succession, all rights and obligations of the bequeather transfer to the successor"
+  },
+  {
+   "id": "ee-pars-147",
+   "cite": "Pärimisseadus § 147",
+   "title": "Legal relations of co-successors",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "the estate is owned by the successors jointly (hereinafter community of the estate)"
+  },
+  {
+   "id": "ee-pars-78",
+   "cite": "Pärimisseadus § 78(1)",
+   "title": "Appointment of executor of will",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "A testator may appoint in a will one or several persons as an executor of the will."
+  },
+  {
+   "id": "ee-pars-81",
+   "cite": "Pärimisseadus § 81(1)",
+   "title": "Rights and obligations of executor of will",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "An executor of a will shall perform the duties provided by law unless otherwise provided by the will."
+  },
+  {
+   "id": "ee-pars-87",
+   "cite": "Pärimisseadus § 87(1)",
+   "title": "Certificate of executor of will",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "A notary shall authenticate a certificate of executor of will at the request of an executor of will."
+  },
+  {
+   "id": "ee-pars-112",
+   "cite": "Pärimisseadus § 112(1)",
+   "title": "Administration of estate",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "A court shall nominate an administrator for administration of an estate"
+  },
+  {
+   "id": "ee-pars-115",
+   "cite": "Pärimisseadus § 115",
+   "title": "Termination of measures for management of estate",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09"
+  },
+  {
+   "id": "ee-pars-166",
+   "cite": "Pärimisseadus § 166(1)",
+   "title": "Initiation of succession proceedings",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "a successor, a creditor of the bequeather, a legatee or any other person who has rights in respect of the estate shall submit a corresponding notarially authenticated application to a notary"
+  },
+  {
+   "id": "ee-pars-171",
+   "cite": "Pärimisseadus § 171(1)",
+   "title": "Succession certificate",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "A notary shall authenticate a succession certificate if sufficient proof is provided concerning the right of succession of a successor and the extent thereof"
+  },
+  {
+   "id": "ee-pars-176",
+   "cite": "Pärimisseadus § 176(2)",
+   "title": "Maintenance of succession register",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "The succession register shall be maintained by the Chamber of Notaries"
+  },
+  {
+   "id": "ee-pars-179",
+   "cite": "Pärimisseadus § 179",
+   "title": "Provision of information from succession register",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "Everyone can access the information in the succession register after the death of the bequeather is certified."
+  },
+  {
+   "id": "ee-pars-176-1",
+   "cite": "Pärimisseadus § 176¹(1)-(2)",
+   "title": "Composition of succession register",
+   "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "Information entered in the succession register is informative."
+  },
+  {
+   "id": "ee-tsus-8",
+   "cite": "Tsiviilseadustiku üldosa seadus § 8(2)",
+   "title": "Active legal capacity of natural persons",
+   "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "The limited active legal capacity of a person of full age affects the validity of the transactions carried out by the person strictly to the extent that the person was unable to understand or direct their actions."
+  },
+  {
+   "id": "ee-tsus-117",
+   "cite": "Tsiviilseadustiku üldosa seadus § 117(2)",
+   "title": "Authority of representation",
+   "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "The authority of representation may be granted by transaction (authority to represent the principal) or may arise by virtue of law (statutory representation)."
+  },
+  {
+   "id": "ee-tsus-118",
+   "cite": "Tsiviilseadustiku üldosa seadus § 118(1)",
+   "title": "Grant of authority to represent the principal",
+   "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "The principal grants the authority for their representation by making a corresponding manifestation of intention to the representative"
+  },
+  {
+   "id": "ee-tsus-125",
+   "cite": "Tsiviilseadustiku üldosa seadus § 125(3)",
+   "title": "Grounds for the authority of representation coming to an end",
+   "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "The authority to represent the principal does not end on the death of the principal unless the contract of mandate on which the representation is based is discharged."
+  },
+  {
+   "id": "ee-tsus-125-4",
+   "cite": "Tsiviilseadustiku üldosa seadus § 125(4)",
+   "title": "Grounds for the authority of representation coming to an end",
+   "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "The authority to represent the principal is presumed to end also when the representative is declared bankrupt, dies or is placed under legal guardianship."
+  },
+  {
+   "id": "ee-tsus-126",
+   "cite": "Tsiviilseadustiku üldosa seadus § 126(1)",
+   "title": "Revocation of authority to represent the principal",
+   "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "The principal may revoke the authority to represent them at any time, even where the authority was granted for a specified period."
+  },
+  {
+   "id": "ee-vos-632",
+   "cite": "Võlaõigusseadus § 632(1)",
+   "title": "Death or bankruptcy of mandator",
+   "url": "https://www.riigiteataja.ee/en/akt/530112026010",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "It is presumed that an authorisation agreement does not expire upon the death of the mandator."
+  },
+  {
+   "id": "ee-vos-632-3",
+   "cite": "Võlaõigusseadus § 632(3)",
+   "title": "Death or bankruptcy of mandator",
+   "url": "https://www.riigiteataja.ee/en/akt/530112026010",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "the authorisation agreement is nevertheless deemed to be in force until such time as the mandatary becomes aware or ought to become aware of the death of the mandator"
+  },
+  {
+   "id": "ee-vos-766",
+   "cite": "Võlaõigusseadus § 766(4)",
+   "title": "Duty to inform patient and obtain his or her consent",
+   "url": "https://www.riigiteataja.ee/en/akt/530112026010",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "In the case of a patient with restricted active legal capacity, the legal representative of the patient has the rights specified in subsections 1 and 3 of this section"
+  },
+  {
+   "id": "ee-vos-767",
+   "cite": "Võlaõigusseadus § 767(1)",
+   "title": "Provision of health care services to patients without capacity to exercise their will",
+   "url": "https://www.riigiteataja.ee/en/akt/530112026010",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "The intentions expressed earlier by a patient or his or her presumed intentions shall, if possible, be ascertained using the help of his or her immediate family."
+  },
+  {
+   "id": "ee-pks-203",
+   "cite": "Perekonnaseadus § 203(2)",
+   "title": "Prerequisites for establishment of guardianship",
+   "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "Guardianship is not required if the interests of an adult can be protected by granting authorisation and through family members or other assistants."
+  },
+  {
+   "id": "ee-pks-203-1",
+   "cite": "Perekonnaseadus § 203(1)",
+   "title": "Prerequisites for establishment of guardianship",
+   "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "If an adult person is permanently unable to understand or direct his or her actions due to mental illness, mental disability or other mental disorder, a court shall appoint a guardian"
+  },
+  {
+   "id": "ee-pks-206",
+   "cite": "Perekonnaseadus § 206",
+   "title": "Obligations of guardian",
+   "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "A guardian shall protect the proprietary and personal rights and interests of a ward."
+  },
+  {
+   "id": "ee-pks-207",
+   "cite": "Perekonnaseadus § 207(1)",
+   "title": "Guardian as legal representative of ward",
+   "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "A guardian is the legal representative of a ward within the scope of its duties."
+  },
+  {
+   "id": "ee-iks-9",
+   "cite": "Isikuandmete kaitse seadus § 9",
+   "title": "Processing of personal data after death of data subject",
+   "url": "https://www.riigiteataja.ee/en/akt/526102026009",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "After the death of the data subject, processing of his or her personal data is permitted only with the consent of the successors of the data subject"
+  },
+  {
+   "id": "ee-rkes-15",
+   "cite": "Rakkude, kudede ja elundite … seadus § 15(1)",
+   "title": "Conditions for removal from deceased donor",
+   "url": "https://www.riigiteataja.ee/en/akt/508012024006",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "the deceased donor had expressed a wish to donate cells, tissues or organs after his or her death … or if no information is available that the person had objected to it"
+  },
+  {
+   "id": "ee-rkes-17",
+   "cite": "Rakkude, kudede ja elundite … seadus § 17(1)",
+   "title": "Declaration of intention of deceased donor",
+   "url": "https://www.riigiteataja.ee/en/akt/508012024006",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "A person may express his or her intention to donate cells, tissues or organs for transplantation after death by confirming it through the health information system"
+  },
+  {
+   "id": "ee-kals-9",
+   "cite": "Kalmistuseadus § 9(1)",
+   "title": "Interment",
+   "url": "https://www.riigiteataja.ee/en/akt/523012024004",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "A deceased person must be interred or cremated without undue delay."
+  },
+  {
+   "id": "ee-kals-10",
+   "cite": "Kalmistuseadus § 10(3)",
+   "title": "Cremation",
+   "url": "https://www.riigiteataja.ee/en/akt/523012024004",
+   "kind": "statute",
+   "retrieved": "2026-12-09",
+   "quote": "Before cremation, the person commissioning the cremation and the cremator must execute an agreement"
+  }
+ ],
+ "roles": [
+  {
+   "id": "ee-volitus",
+   "canonical": "financial-poa-durable",
+   "group": "financial",
+   "name": "Esindaja volituse alusel",
+   "localNames": [
+    "volitus",
+    "volikiri",
+    "esindaja",
+    "käsundisaaja"
+   ],
+   "summary": "A representative authorised by the principal. Estonia has no separate enduring instrument: the ordinary authorisation already runs through incapacity, because no capacity-based ground ends it, and it is presumed to survive the principal's death as well.",
+   "lane": {
+    "assigned": {
+     "event": "Principal manifests the intention to grant authority",
+     "phase": "capable",
+     "citations": [
+      "ee-tsus-118",
+      "ee-tsus-117"
+     ]
+    },
+    "starts": {
+     "event": "On grant, unless the grant says otherwise",
+     "phase": "capable",
+     "citations": [
+      "ee-tsus-118"
+     ]
+    },
+    "ends": [
+     {
+      "event": "Revocation by the principal, at any time",
+      "phase": "capable",
+      "citations": [
+       "ee-tsus-126"
+      ]
+     },
+     {
+      "event": "Death, bankruptcy or guardianship of the representative (presumed)",
+      "phase": "capable",
+      "citations": [
+       "ee-tsus-125-4"
+      ]
+     },
+     {
+      "event": "Discharge of the underlying authorisation agreement — not the principal's death by itself",
+      "phase": "deceased",
+      "citations": [
+       "ee-tsus-125",
+       "ee-vos-632",
+       "ee-vos-632-3"
+      ]
+     }
+    ],
+    "activePhases": [
+     "capable",
+     "incapacitated",
+     "deceased",
+     "administration"
+    ]
+   },
+   "stateMachine": {
+    "states": [
+     {
+      "id": "not_designated",
+      "label": "No authority granted"
+     },
+     {
+      "id": "active",
+      "label": "Authority in force"
+     },
+     {
+      "id": "terminated",
+      "label": "Authority ended"
+     }
+    ],
+    "transitions": [
+     {
+      "id": "ee-t-vol-grant",
+      "from": "not_designated",
+      "to": "active",
+      "event": "Volituse andmine — manifestation of intention to the representative, the counterparty or the public",
+      "citations": [
+       "ee-tsus-118"
+      ]
+     },
+     {
+      "id": "ee-t-vol-incap",
+      "from": "active",
+      "to": "active",
+      "event": "Principal loses capacity — incapacity is not among the grounds that end authority, and § 203(2) PKS treats authorisation as making guardianship unnecessary",
+      "citations": [
+       "ee-tsus-125",
+       "ee-tsus-8",
+       "ee-pks-203"
+      ]
+     },
+     {
+      "id": "ee-t-vol-death",
+      "from": "active",
+      "to": "active",
+      "event": "Principal dies — authority is presumed to continue unless the underlying mandate is discharged",
+      "citations": [
+       "ee-tsus-125",
+       "ee-vos-632"
+      ]
+     },
+     {
+      "id": "ee-t-vol-knowledge",
+      "from": "active",
+      "to": "terminated",
+      "event": "Where the agreement does expire on death, it is deemed in force until the representative knows or ought to know of it",
+      "citations": [
+       "ee-vos-632-3"
+      ]
+     },
+     {
+      "id": "ee-t-vol-revoke",
+      "from": "active",
+      "to": "terminated",
+      "event": "Revocation by the principal",
+      "citations": [
+       "ee-tsus-126"
+      ]
+     },
+     {
+      "id": "ee-t-vol-rep",
+      "from": "active",
+      "to": "terminated",
+      "event": "Representative dies, is declared bankrupt or is placed under guardianship",
+      "citations": [
+       "ee-tsus-125-4"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ee-eestkostja",
+   "canonical": "guardian-person",
+   "group": "court",
+   "name": "Eestkostja (täisealise üle)",
+   "localNames": [
+    "eestkostja",
+    "eestkoste",
+    "eestkostetav"
+   ],
+   "summary": "A court-appointed guardian for an adult permanently unable to understand or direct their actions. One appointment covers both personal and proprietary matters, limited to the functions the court finds necessary, and it is subsidiary to any authorisation already granted.",
+   "lane": {
+    "assigned": {
+     "event": "Court appoints a guardian on application or on its own initiative",
+     "phase": "incapacitated",
+     "citations": [
+      "ee-pks-203-1"
+     ]
+    },
+    "starts": {
+     "event": "On appointment, within the scope of the functions set by the court",
+     "phase": "incapacitated",
+     "citations": [
+      "ee-pks-207",
+      "ee-pks-203"
+     ]
+    },
+    "ends": [
+     {
+      "event": "Court terminates or restricts the guardianship",
+      "phase": "incapacitated",
+      "citations": [
+       "ee-pks-206"
+      ]
+     },
+     {
+      "event": "Death of the ward",
+      "phase": "deceased",
+      "citations": [
+       "ee-pks-206"
+      ]
+     }
+    ],
+    "activePhases": [
+     "incapacitated"
+    ]
+   },
+   "stateMachine": {
+    "states": [
+     {
+      "id": "not_designated",
+      "label": "No guardian"
+     },
+     {
+      "id": "active",
+      "label": "Guardian appointed"
+     },
+     {
+      "id": "terminated",
+      "label": "Guardianship ended"
+     }
+    ],
+    "transitions": [
+     {
+      "id": "ee-t-eest-app",
+      "from": "not_designated",
+      "to": "active",
+      "event": "Kohus määrab eestkostja — only for the functions for which guardianship is required",
+      "conditions": [
+       "Not required where the adult's interests can be protected by an authorisation already granted"
+      ],
+      "citations": [
+       "ee-pks-203-1",
+       "ee-pks-203"
+      ]
+     },
+     {
+      "id": "ee-t-eest-end",
+      "from": "active",
+      "to": "terminated",
+      "event": "Court terminates the guardianship on its own initiative or on application",
+      "citations": [
+       "ee-pks-206"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ee-parija",
+   "canonical": "universal-successor-heir",
+   "group": "estate",
+   "name": "Pärija",
+   "localNames": [
+    "pärija",
+    "pärandvara",
+    "kaaspärijad"
+   ],
+   "summary": "The estate transfers to the successor at the opening of the succession. Acceptance is the default: a successor who does not renounce within three months is deemed to have accepted, and co-successors then hold the estate jointly.",
+   "lane": {
+    "assigned": {
+     "event": "By will, succession contract or intestate entitlement",
+     "phase": "capable",
+     "citations": [
+      "ee-pars-130"
+     ]
+    },
+    "starts": {
+     "event": "On the opening of the succession, that is on death",
+     "phase": "deceased",
+     "citations": [
+      "ee-pars-4"
+     ]
+    },
+    "ends": [
+     {
+      "event": "Renunciation within three months, or distribution of the estate",
+      "phase": "administration",
+      "citations": [
+       "ee-pars-119",
+       "ee-pars-147"
+      ]
+     }
+    ],
+    "activePhases": [
+     "deceased",
+     "administration"
+    ]
+   },
+   "stateMachine": {
+    "states": [
+     {
+      "id": "not_designated",
+      "label": "Before death"
+     },
+     {
+      "id": "active",
+      "label": "Estate vested, renunciation still open"
+     },
+     {
+      "id": "terminated",
+      "label": "Renounced"
+     }
+    ],
+    "transitions": [
+     {
+      "id": "ee-t-par-vest",
+      "from": "not_designated",
+      "to": "active",
+      "event": "Pärandi avanemine — the estate transfers to the successor",
+      "citations": [
+       "ee-pars-4"
+      ]
+     },
+     {
+      "id": "ee-t-par-deemed",
+      "from": "active",
+      "to": "active",
+      "event": "Three months pass without renunciation — acceptance is deemed",
+      "citations": [
+       "ee-pars-118",
+       "ee-pars-119"
+      ]
+     },
+     {
+      "id": "ee-t-par-proceedings",
+      "from": "active",
+      "to": "active",
+      "event": "Succession proceedings initiated by notarially authenticated application of a successor, creditor, legatee or other interested person",
+      "citations": [
+       "ee-pars-166"
+      ]
+     },
+     {
+      "id": "ee-t-par-cert",
+      "from": "active",
+      "to": "active",
+      "event": "Notary authenticates a succession certificate, and the entry becomes readable by anyone once death is certified",
+      "citations": [
+       "ee-pars-171",
+       "ee-pars-176",
+       "ee-pars-179",
+       "ee-pars-176-1"
+      ]
+     },
+     {
+      "id": "ee-t-par-renounce",
+      "from": "active",
+      "to": "terminated",
+      "event": "Written application of renunciation to a notary within the term",
+      "citations": [
+       "ee-pars-119"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ee-testamenditaitja",
+   "canonical": "personal-representative-executor",
+   "group": "estate",
+   "name": "Testamenditäitja",
+   "localNames": [
+    "testamenditäitja"
+   ],
+   "summary": "An executor named in the will, who performs the duties the law sets unless the will provides otherwise and who also carries the obligations of an administrator of the estate. A notary authenticates a certificate stating the executor's powers.",
+   "lane": {
+    "assigned": {
+     "event": "Testator appoints an executor, or an alternative executor, in the will",
+     "phase": "capable",
+     "citations": [
+      "ee-pars-78"
+     ]
+    },
+    "starts": {
+     "event": "On acceptance of the duty after the succession opens",
+     "phase": "deceased",
+     "citations": [
+      "ee-pars-81"
+     ]
+    },
+    "ends": [
+     {
+      "event": "Completion of the duties, or release by the court",
+      "phase": "administration",
+      "citations": [
+       "ee-pars-81"
+      ]
+     }
+    ],
+    "activePhases": [
+     "deceased",
+     "administration"
+    ]
+   },
+   "stateMachine": {
+    "states": [
+     {
+      "id": "not_designated",
+      "label": "No executor named"
+     },
+     {
+      "id": "designated",
+      "label": "Named in the will"
+     },
+     {
+      "id": "active",
+      "label": "Administering"
+     },
+     {
+      "id": "terminated",
+      "label": "Released or complete"
+     }
+    ],
+    "transitions": [
+     {
+      "id": "ee-t-tt-name",
+      "from": "not_designated",
+      "to": "designated",
+      "event": "Appointment in the will",
+      "citations": [
+       "ee-pars-78"
+      ]
+     },
+     {
+      "id": "ee-t-tt-accept",
+      "from": "designated",
+      "to": "active",
+      "event": "Acceptance of the duty of executor",
+      "citations": [
+       "ee-pars-81"
+      ]
+     },
+     {
+      "id": "ee-t-tt-cert",
+      "from": "active",
+      "to": "active",
+      "event": "Notary authenticates a certificate of executor of will at the executor's request",
+      "citations": [
+       "ee-pars-87"
+      ]
+     },
+     {
+      "id": "ee-t-tt-end",
+      "from": "active",
+      "to": "terminated",
+      "event": "Duties performed, or release by the court",
+      "citations": [
+       "ee-pars-81"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ee-parandi-hooldaja",
+   "canonical": "personal-representative-administrator",
+   "group": "estate",
+   "name": "Pärandi hooldaja",
+   "localNames": [
+    "pärandi hooldaja",
+    "pärandvara valitseja"
+   ],
+   "summary": "A court-nominated administrator of the estate, appointed as a management measure where the estate needs protecting. The court may direct possession, use and disposal, and appoints an enforcement agent to inventory the estate.",
+   "lane": {
+    "assigned": {
+     "event": "Court nominates an administrator as a measure for managing the estate",
+     "phase": "deceased",
+     "citations": [
+      "ee-pars-112"
+     ]
+    },
+    "starts": {
+     "event": "On nomination by the court",
+     "phase": "deceased",
+     "citations": [
+      "ee-pars-112"
+     ]
+    },
+    "ends": [
+     {
+      "event": "Court terminates the management measures",
+      "phase": "administration",
+      "citations": [
+       "ee-pars-115"
+      ]
+     }
+    ],
+    "activePhases": [
+     "deceased",
+     "administration"
+    ]
+   },
+   "stateMachine": {
+    "states": [
+     {
+      "id": "not_designated",
+      "label": "No administrator"
+     },
+     {
+      "id": "active",
+      "label": "Administering under court orders"
+     },
+     {
+      "id": "terminated",
+      "label": "Measures terminated"
+     }
+    ],
+    "transitions": [
+     {
+      "id": "ee-t-ph-app",
+      "from": "not_designated",
+      "to": "active",
+      "event": "Kohus määrab pärandi hooldaja",
+      "citations": [
+       "ee-pars-112"
+      ]
+     },
+     {
+      "id": "ee-t-ph-end",
+      "from": "active",
+      "to": "terminated",
+      "event": "Termination of the measures for management of the estate",
+      "citations": [
+       "ee-pars-115"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ee-donor-tahteavaldus",
+   "canonical": "anatomical-gift-agent",
+   "group": "remains",
+   "name": "Surnud doonori tahteavaldus ja lähedased",
+   "localNames": [
+    "tahteavaldus",
+    "surnud doonor"
+   ],
+   "summary": "Donation rests on the deceased's own declaration, recorded in the national health information system. Where none is recorded, removal is permitted unless information shows the person objected, and relatives are asked in a fixed order to establish what the deceased intended rather than to decide for them.",
+   "lane": {
+    "assigned": {
+     "event": "Person confirms the intention through the health information system or otherwise clearly",
+     "phase": "capable",
+     "citations": [
+      "ee-rkes-17"
+     ]
+    },
+    "starts": {
+     "event": "On death, once death is established",
+     "phase": "deceased",
+     "citations": [
+      "ee-rkes-15"
+     ]
+    },
+    "ends": [
+     {
+      "event": "Removal carried out, or the procurement decision is closed",
+      "phase": "deceased",
+      "citations": [
+       "ee-rkes-15"
+      ]
+     }
+    ],
+    "activePhases": [
+     "deceased"
+    ]
+   },
+   "stateMachine": {
+    "states": [
+     {
+      "id": "not_designated",
+      "label": "No declaration recorded"
+     },
+     {
+      "id": "designated",
+      "label": "Declaration in the health information system"
+     },
+     {
+      "id": "active",
+      "label": "Consulted after death"
+     },
+     {
+      "id": "terminated",
+      "label": "Decision closed"
+     }
+    ],
+    "transitions": [
+     {
+      "id": "ee-t-don-decl",
+      "from": "not_designated",
+      "to": "designated",
+      "event": "Tahteavaldus recorded in the health information system",
+      "citations": [
+       "ee-rkes-17"
+      ]
+     },
+     {
+      "id": "ee-t-don-death",
+      "from": "designated",
+      "to": "active",
+      "event": "Procurer verifies the declaration in the health information system after death",
+      "citations": [
+       "ee-rkes-17"
+      ]
+     },
+     {
+      "id": "ee-t-don-presumed",
+      "from": "not_designated",
+      "to": "active",
+      "event": "No declaration recorded — removal permitted where no information shows the person objected, relatives consulted in order to establish intention",
+      "citations": [
+       "ee-rkes-15",
+       "ee-rkes-17"
+      ]
+     },
+     {
+      "id": "ee-t-don-end",
+      "from": "active",
+      "to": "terminated",
+      "event": "Removal carried out or declined",
+      "citations": [
+       "ee-rkes-15"
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "features": {
+  "poaDurableByDefault": {
+   "value": true,
+   "note": "Reached by omission rather than by a durability clause. Estonia has no enduring power of attorney as a separate instrument; the ordinary volitus simply has no capacity-based terminating ground in § 125 TsÜS, and § 203(2) PKS makes guardianship unnecessary where an authorisation already protects the adult's interests.",
+   "citations": [
+    "ee-tsus-125",
+    "ee-tsus-8",
+    "ee-pks-203"
+   ]
+  },
+  "springingPoaAllowed": {
+   "value": "yes",
+   "note": "A grant may be made subject to a condition; § 125(2) TsÜS ends authority when a resolutive condition is fulfilled, so a suspensive one may equally delay its start. No dedicated springing instrument exists and no case law was read for this.",
+   "citations": [
+    "ee-tsus-118",
+    "ee-tsus-125"
+   ],
+   "unverified": true
+  },
+  "poaRegistrationBeforeUse": {
+   "value": false,
+   "note": "Authority is granted by a manifestation of intention to the representative, the counterparty or the public. No register conditions its validity or its use.",
+   "citations": [
+    "ee-tsus-118",
+    "ee-tsus-117"
+   ]
+  },
+  "healthAgentStartsOn": {
+   "value": "on-appointment",
+   "note": "Estonia has no appointed health-care agent. Where a patient's active legal capacity is restricted, § 766(4) VÕS gives the consent right to the legal representative — in practice the court-appointed guardian — so the authority begins with that appointment.",
+   "citations": [
+    "ee-vos-766",
+    "ee-pks-207",
+    "ee-vos-767"
+   ]
+  },
+  "healthAgentPostDeathAuthority": {
+   "value": false,
+   "note": "The patient-contract provisions confer no authority after death; the successors take the estate instead.",
+   "citations": [
+    "ee-vos-766",
+    "ee-pars-4"
+   ]
+  },
+  "supportedDecisionMakingStatute": {
+   "value": false,
+   "year": null,
+   "name": null,
+   "note": "No supported decision-making statute. The phrase returns nothing in a full-text search of the English corpus against working controls, and § 203(2) PKS points the other way — informal assistance is a reason not to appoint a guardian, not a status the law creates.",
+   "citations": [
+    "ee-pks-203"
+   ]
+  },
+  "digitalAssetsFiduciaryStatute": {
+   "value": false,
+   "year": null,
+   "name": null,
+   "note": "No digital-assets statute. 'digital assets', 'digital estate' and 'digital inheritance' all return nothing in a full-text phrase search of the English corpus against working controls. What Estonia has instead is § 9 IKS, which puts the deceased's personal data in the hands of the successors for ten years.",
+   "citations": [
+    "ee-iks-9"
+   ]
+  },
+  "onlineToolsRecognisedInLaw": {
+   "value": false,
+   "note": "'online tool' returns nothing in a full-text phrase search of the English corpus against working controls.",
+   "citations": [
+    "ee-iks-9"
+   ]
+  },
+  "organDonationModel": {
+   "value": "opt-out",
+   "optOutSinceYear": null,
+   "name": "Rakkude, kudede ja elundite hankimise, käitlemise ja siirdamise seadus § 15",
+   "note": "Removal is permitted where the deceased expressed a wish to donate or where no information is available that the person objected. The year the opt-out rule was first enacted was not established from the statute read.",
+   "citations": [
+    "ee-rkes-15",
+    "ee-rkes-17"
+   ]
+  },
+  "probateGrantName": {
+   "value": "pärimistunnistus",
+   "note": "A succession certificate authenticated by a notary. It proves the right of succession and its extent; it does not vest the estate, which has already passed at the opening of the succession.",
+   "citations": [
+    "ee-pars-171",
+    "ee-pars-4",
+    "ee-pars-176",
+    "ee-pars-179"
+   ]
+  },
+  "deceasedPersonalDataProtected": {
+   "value": true,
+   "note": "Consent given by the data subject stays valid for 10 years after death, 20 if they died a minor, unless they decided otherwise; within that window processing needs the consent of the successors, and any one of several successors may give it. Name, sex, dates of birth and death, the fact of death and the time and place of burial are excluded.",
+   "citations": [
+    "ee-iks-9"
+   ]
+  }
+ }
+}

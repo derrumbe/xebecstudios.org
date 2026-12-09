@@ -13,12 +13,12 @@ jurisdictions:
 
 | Canonical role | Jurisdictions | Countries |
 |---|---|---|
-| `personal-representative-executor` | 62 | **26** |
+| `personal-representative-executor` | 63 | **27** |
 | `conservator-estate` | 65 | 23 |
-| `personal-representative-administrator` | 58 | 22 |
-| `anatomical-gift-agent` | 59 | 21 |
-| `financial-poa-durable` | 55 | 18 |
-| `guardian-person` | 56 | 19 |
+| `personal-representative-administrator` | 59 | 23 |
+| `anatomical-gift-agent` | 60 | 22 |
+| `financial-poa-durable` | 56 | 19 |
+| `guardian-person` | 57 | 20 |
 | `health-care-agent` | 54 | 16 |
 | … | | |
 | `digital-assets-fiduciary` | 34 | **4** |
@@ -26,7 +26,7 @@ jurisdictions:
 
 Every legal system in the set has someone who steps into a dead person's shoes, and almost
 all have someone who acts for a living person who cannot. Executor or its equivalent is the
-single most universal role in the data, present in 26 of 26 countries.
+single most universal role in the data, present in 27 of 27 countries.
 
 **The gap is not conceptual, it is digital.** `online-tool-designee` exists in two countries.
 Whatever a standard needs to carry, it is not a new idea about who may act — that idea is
@@ -45,7 +45,7 @@ one.
 ## 2. Four regimes, in three countries, address post-mortem digital authority directly
 
 Only France and the United States have a statute conferring fiduciary access to digital
-assets as such (`digitalAssetsFiduciaryStatute`: true in 30 of the 52 jurisdictions that record
+assets as such (`digitalAssetsFiduciaryStatute`: true in 30 of the 53 jurisdictions that record
 it — France, the US model layer, the RUFADAA states, and **Delaware, which is not one of them**;
 the two US states with no fiduciary-access statute at all, Massachusetts and Louisiana, record it false).
 Italy arrives at a nearby place by a different route. The four shapes are not variations — they
@@ -106,8 +106,8 @@ an incumbent standard.
 
 ## 4. Durability by default is a minority rule, and three routes reach it
 
-`poaDurableByDefault` is **false in 29** of the 54 jurisdictions that record it and **true in 25**
-— Denmark, Finland, Germany, the Netherlands and Sweden, plus the US model layer and the states
+`poaDurableByDefault` is **false in 29** of the 55 jurisdictions that record it and **true in 26**
+— Denmark, Estonia, Finland, Germany, the Netherlands and Sweden, plus the US model layer and the states
 that took the Uniform Power of Attorney Act: Idaho, Illinois, **Iowa**, Kentucky, Maine, Michigan,
 **Nebraska**, New York, North Carolina, Ohio, Oklahoma, Pennsylvania, Utah, Virginia and West Virginia, with
 **Maryland** reaching the same default through an act of its own and Louisiana by an entirely
@@ -219,7 +219,7 @@ the same four words — "durable power of attorney".
 
 ## 5. Registration before use splits the common-law world against itself
 
-`poaRegistrationBeforeUse` is true in 11 of the 50 jurisdictions that record it and false in 39.
+`poaRegistrationBeforeUse` is true in 11 of the 51 jurisdictions that record it and false in 40.
 The split does not follow legal
 family: England & Wales, Scotland, Ireland, Singapore, Japan, South Korea, Denmark, Finland,
 France and Italy require a registration or filing step; most US states, the Australian states,
@@ -234,10 +234,10 @@ and one that cannot exist until an authority acts.
 
 ## 6. Organ donation: opt-out is European, recent, and still soft
 
-`organDonationModel` is **opt-in in 44** of the 55 jurisdictions that record it and **opt-out in
-11**. The opt-out set
-is almost entirely European — Austria, Finland, France, Ireland, the Netherlands, Spain, Sweden
-and all three UK jurisdictions — plus Singapore.
+`organDonationModel` is **opt-in in 44** of the 56 jurisdictions that record it and **opt-out in
+12**. The opt-out set
+is almost entirely European — Austria, Estonia, Finland, France, Ireland, the Netherlands, Spain,
+Sweden and all three UK jurisdictions — plus Singapore.
 
 Nearly all are *soft* opt-out: Ireland's deemed consent does not apply at all where no
 designated family member can be identified; the Netherlands registers silence as *geen bezwaar*
@@ -271,7 +271,7 @@ These are federal-layer roles inherited by every sub-national file in the US, Au
 Canada. They are national programme mechanics, not a global pattern, and treating them as
 one would over-generalise from three countries.
 
-The inverse is `universal-successor-heir`: **18 jurisdictions across 18 countries**, exactly
+The inverse is `universal-successor-heir`: **19 jurisdictions across 19 countries**, exactly
 one per country. It marks civil-law universal succession — the heir takes the estate as a whole
 rather than through an appointed representative.
 
@@ -305,8 +305,8 @@ not a fact about the law.
 
 ## 8. Supported decision-making is the newest idea and spreads unevenly
 
-`supportedDecisionMakingStatute` is true in 24 of the 36 jurisdictions that record it and false in
-12 — the thinnest coverage of any feature here, so read it as two thirds of what has been sourced
+`supportedDecisionMakingStatute` is true in 24 of the 37 jurisdictions that record it and false in
+13 — the thinnest coverage of any feature here, so read it as two thirds of what has been sourced
 rather than a third of the set. Notably the **US model layer is
 false while thirteen US states are true** — **Arizona**, California, **Colorado**, Delaware,
 Florida, Illinois, **Indiana**, Maryland, New York, Texas, Utah, Virginia and Washington — so the
@@ -2783,3 +2783,56 @@ inverse of Austria, where the register that started the authority is also what e
 registers the *beginning* and pushes it outward; the ending is left to good faith. A credential format
 that carries a scope and an issuer but has no answer to "and has this silently lapsed" would be a
 faithful implementation of Swiss law, and would be wrong about Austria for the opposite reason.
+
+## 24. In two systems the power you granted outlives you, and nothing records that it did
+
+Everything in §4 asks whether a power survives the principal's *incapacity*. Two jurisdictions in
+this set answer a question nobody else asks: whether it survives their *death*.
+
+**Estonia says it does, twice, in two different codes.** TsÜS §125(2) lists twelve grounds on which
+an authority of representation ends, and "the principal dies" is one of them — so a reader who stops
+there gets the ordinary answer. §125(3) then takes it back: the authority "does not end on the death
+of the principal unless the contract of mandate on which the representation is based is discharged".
+VÕS §632(1) says the same from the contract side — "It is presumed that an authorisation agreement
+does not expire upon the death of the mandator." The authority is tied to the underlying mandate,
+not to the person, so death alone does not reach it.
+
+**Germany reaches the same place by the same route**, and the data already recorded it: a
+Vorsorgevollmacht is granted by unilateral declaration and, in doubt, survives both incapacity and
+death. India looks like a third case and is not. Agency coupled with an interest survives the
+principal's insanity and death too, but it does so **to protect the agent**, not to continue the
+principal's choice — the authority cannot be terminated to the prejudice of the agent's own interest
+in the property. Same outcome, opposite beneficiary, and a standard that modelled them together
+would be wrong about who the persistence is for.
+
+### Why this matters more than its size
+
+§13 and §22 argue that no jurisdiction has built an evidence layer for the person the deceased
+actually chose. Estonia and Germany are the closest anyone comes, and they get there without
+building anything: the ordinary power simply never stops. The person the principal picked is still
+authorised the morning after the death, with no grant, no certificate and no waiting period.
+
+**And a counterparty has no way to find out.** Estonia registers a great deal — §176(2) PärS puts a
+succession register in the hands of the Chamber of Notaries, and §179 opens it to a degree no other
+register in this reference matches: *"Everyone can access the information in the succession register
+after the death of the bequeather is certified"*, on nothing more than a name and a personal
+identification code. That is precisely the access property §22 found Austria withholding from its
+representation register. Estonia grants it — and attaches it to the wrong instrument. §176¹(2) lists
+what the register holds: wills, succession contracts, estate management measures, succession
+proceedings, succession certificates. **Powers of attorney are not among them.** The one authority
+that is still live after death is the one the open register does not record.
+
+Even for what it does record, §176¹(1) adds the qualification this page has met before:
+*"Information entered in the succession register is informative."* Open, searchable, and without
+legal effect — Virginia's §54.1-2996 problem in a system that otherwise solved the access half.
+
+### What it costs a standard
+
+"Authority ends at death" is the safest-looking default in any model of delegated authority, and in
+this data it is wrong in two countries — not as an exotic carve-out but as the ordinary rule for the
+ordinary instrument. A format that encodes termination-on-death structurally, rather than as a
+jurisdiction-dependent fact evaluated against a governing law and a date, cannot represent a German
+or Estonian power at all. VÕS §632(3) adds the sting: where the agreement *does* expire, it is
+"deemed to be in force until such time as the mandatary becomes aware or ought to become aware of
+the death" — so even the ending is relative to someone's knowledge, which is §19's problem arriving
+from a direction §19 did not look.

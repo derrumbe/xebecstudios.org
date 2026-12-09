@@ -13742,6 +13742,242 @@
    }
   ]
  },
+ "ee-national": {
+  "features": {
+   "poaDurableByDefault": {
+    "value": true,
+    "note": "Reached by omission rather than by a durability clause. Estonia has no enduring power of attorney as a separate instrument; the ordinary volitus simply has no capacity-based terminating ground in § 125 TsÜS, and § 203(2) PKS makes guardianship unnecessary where an authorisation already protects the adult's interests.",
+    "citations": [
+     "ee-tsus-125",
+     "ee-tsus-8",
+     "ee-pks-203"
+    ]
+   },
+   "springingPoaAllowed": {
+    "value": "yes",
+    "note": "A grant may be made subject to a condition; § 125(2) TsÜS ends authority when a resolutive condition is fulfilled, so a suspensive one may equally delay its start. No dedicated springing instrument exists and no case law was read for this.",
+    "citations": [
+     "ee-tsus-118",
+     "ee-tsus-125"
+    ],
+    "unverified": true
+   },
+   "poaRegistrationBeforeUse": {
+    "value": false,
+    "note": "Authority is granted by a manifestation of intention to the representative, the counterparty or the public. No register conditions its validity or its use.",
+    "citations": [
+     "ee-tsus-118",
+     "ee-tsus-117"
+    ]
+   },
+   "healthAgentStartsOn": {
+    "value": "on-appointment",
+    "note": "Estonia has no appointed health-care agent. Where a patient's active legal capacity is restricted, § 766(4) VÕS gives the consent right to the legal representative — in practice the court-appointed guardian — so the authority begins with that appointment.",
+    "citations": [
+     "ee-vos-766",
+     "ee-pks-207",
+     "ee-vos-767"
+    ]
+   },
+   "healthAgentPostDeathAuthority": {
+    "value": false,
+    "note": "The patient-contract provisions confer no authority after death; the successors take the estate instead.",
+    "citations": [
+     "ee-vos-766",
+     "ee-pars-4"
+    ]
+   },
+   "supportedDecisionMakingStatute": {
+    "value": false,
+    "year": null,
+    "name": null,
+    "note": "No supported decision-making statute. The phrase returns nothing in a full-text search of the English corpus against working controls, and § 203(2) PKS points the other way — informal assistance is a reason not to appoint a guardian, not a status the law creates.",
+    "citations": [
+     "ee-pks-203"
+    ]
+   },
+   "digitalAssetsFiduciaryStatute": {
+    "value": false,
+    "year": null,
+    "name": null,
+    "note": "No digital-assets statute. 'digital assets', 'digital estate' and 'digital inheritance' all return nothing in a full-text phrase search of the English corpus against working controls. What Estonia has instead is § 9 IKS, which puts the deceased's personal data in the hands of the successors for ten years.",
+    "citations": [
+     "ee-iks-9"
+    ]
+   },
+   "onlineToolsRecognisedInLaw": {
+    "value": false,
+    "note": "'online tool' returns nothing in a full-text phrase search of the English corpus against working controls.",
+    "citations": [
+     "ee-iks-9"
+    ]
+   },
+   "organDonationModel": {
+    "value": "opt-out",
+    "optOutSinceYear": null,
+    "name": "Rakkude, kudede ja elundite hankimise, käitlemise ja siirdamise seadus § 15",
+    "note": "Removal is permitted where the deceased expressed a wish to donate or where no information is available that the person objected. The year the opt-out rule was first enacted was not established from the statute read.",
+    "citations": [
+     "ee-rkes-15",
+     "ee-rkes-17"
+    ]
+   },
+   "probateGrantName": {
+    "value": "pärimistunnistus",
+    "note": "A succession certificate authenticated by a notary. It proves the right of succession and its extent; it does not vest the estate, which has already passed at the opening of the succession.",
+    "citations": [
+     "ee-pars-171",
+     "ee-pars-4",
+     "ee-pars-176",
+     "ee-pars-179"
+    ]
+   },
+   "deceasedPersonalDataProtected": {
+    "value": true,
+    "note": "Consent given by the data subject stays valid for 10 years after death, 20 if they died a minor, unless they decided otherwise; within that window processing needs the consent of the successors, and any one of several successors may give it. Name, sex, dates of birth and death, the fact of death and the time and place of burial are excluded.",
+    "citations": [
+     "ee-iks-9"
+    ]
+   }
+  },
+  "citations": [
+   {
+    "id": "ee-tsus-125",
+    "cite": "Tsiviilseadustiku üldosa seadus § 125(3)",
+    "title": "Grounds for the authority of representation coming to an end",
+    "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "The authority to represent the principal does not end on the death of the principal unless the contract of mandate on which the representation is based is discharged."
+   },
+   {
+    "id": "ee-tsus-8",
+    "cite": "Tsiviilseadustiku üldosa seadus § 8(2)",
+    "title": "Active legal capacity of natural persons",
+    "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "The limited active legal capacity of a person of full age affects the validity of the transactions carried out by the person strictly to the extent that the person was unable to understand or direct their actions."
+   },
+   {
+    "id": "ee-pks-203",
+    "cite": "Perekonnaseadus § 203(2)",
+    "title": "Prerequisites for establishment of guardianship",
+    "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "Guardianship is not required if the interests of an adult can be protected by granting authorisation and through family members or other assistants."
+   },
+   {
+    "id": "ee-tsus-118",
+    "cite": "Tsiviilseadustiku üldosa seadus § 118(1)",
+    "title": "Grant of authority to represent the principal",
+    "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "The principal grants the authority for their representation by making a corresponding manifestation of intention to the representative"
+   },
+   {
+    "id": "ee-tsus-117",
+    "cite": "Tsiviilseadustiku üldosa seadus § 117(2)",
+    "title": "Authority of representation",
+    "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "The authority of representation may be granted by transaction (authority to represent the principal) or may arise by virtue of law (statutory representation)."
+   },
+   {
+    "id": "ee-vos-766",
+    "cite": "Võlaõigusseadus § 766(4)",
+    "title": "Duty to inform patient and obtain his or her consent",
+    "url": "https://www.riigiteataja.ee/en/akt/530112026010",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "In the case of a patient with restricted active legal capacity, the legal representative of the patient has the rights specified in subsections 1 and 3 of this section"
+   },
+   {
+    "id": "ee-pks-207",
+    "cite": "Perekonnaseadus § 207(1)",
+    "title": "Guardian as legal representative of ward",
+    "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "A guardian is the legal representative of a ward within the scope of its duties."
+   },
+   {
+    "id": "ee-vos-767",
+    "cite": "Võlaõigusseadus § 767(1)",
+    "title": "Provision of health care services to patients without capacity to exercise their will",
+    "url": "https://www.riigiteataja.ee/en/akt/530112026010",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "The intentions expressed earlier by a patient or his or her presumed intentions shall, if possible, be ascertained using the help of his or her immediate family."
+   },
+   {
+    "id": "ee-pars-4",
+    "cite": "Pärimisseadus § 4(1)",
+    "title": "Transfer of estate to successor",
+    "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "Upon the opening of a succession, the estate transfers to a successor."
+   },
+   {
+    "id": "ee-iks-9",
+    "cite": "Isikuandmete kaitse seadus § 9",
+    "title": "Processing of personal data after death of data subject",
+    "url": "https://www.riigiteataja.ee/en/akt/526102026009",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "After the death of the data subject, processing of his or her personal data is permitted only with the consent of the successors of the data subject"
+   },
+   {
+    "id": "ee-rkes-15",
+    "cite": "Rakkude, kudede ja elundite … seadus § 15(1)",
+    "title": "Conditions for removal from deceased donor",
+    "url": "https://www.riigiteataja.ee/en/akt/508012024006",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "the deceased donor had expressed a wish to donate cells, tissues or organs after his or her death … or if no information is available that the person had objected to it"
+   },
+   {
+    "id": "ee-rkes-17",
+    "cite": "Rakkude, kudede ja elundite … seadus § 17(1)",
+    "title": "Declaration of intention of deceased donor",
+    "url": "https://www.riigiteataja.ee/en/akt/508012024006",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "A person may express his or her intention to donate cells, tissues or organs for transplantation after death by confirming it through the health information system"
+   },
+   {
+    "id": "ee-pars-171",
+    "cite": "Pärimisseadus § 171(1)",
+    "title": "Succession certificate",
+    "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "A notary shall authenticate a succession certificate if sufficient proof is provided concerning the right of succession of a successor and the extent thereof"
+   },
+   {
+    "id": "ee-pars-176",
+    "cite": "Pärimisseadus § 176(2)",
+    "title": "Maintenance of succession register",
+    "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "The succession register shall be maintained by the Chamber of Notaries"
+   },
+   {
+    "id": "ee-pars-179",
+    "cite": "Pärimisseadus § 179",
+    "title": "Provision of information from succession register",
+    "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+    "kind": "statute",
+    "retrieved": "2026-12-09",
+    "quote": "Everyone can access the information in the succession register after the death of the bequeather is certified."
+   }
+  ]
+ },
  "br-national": {
   "features": {
    "poaDurableByDefault": {
