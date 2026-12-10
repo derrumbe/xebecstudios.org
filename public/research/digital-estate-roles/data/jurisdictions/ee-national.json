@@ -446,6 +446,64 @@
       ]
      }
     ]
+   },
+   "nameEn": {
+    "en": "Representative under an authorisation",
+    "basis": "descriptive"
+   },
+   "localNamesEn": {
+    "volitus": {
+     "en": "Authority to represent the principal",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-tsus-118",
+      "cite": "Tsiviilseadustiku üldosa seadus § 118",
+      "title": "Grant of authority to represent the principal",
+      "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "The principal grants the authority for their representation by making a corresponding manifestation of intention to the representative"
+     }
+    },
+    "volikiri": {
+     "en": "Power of attorney",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-tsus-125",
+      "cite": "Tsiviilseadustiku üldosa seadus § 125(5)",
+      "title": "Grounds for the authority of representation coming to an end",
+      "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "Where a written instrument (power of attorney) is issued concerning the authority to represent the principal"
+     }
+    },
+    "esindaja": {
+     "en": "Representative",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-tsus-117",
+      "cite": "Tsiviilseadustiku üldosa seadus § 117",
+      "title": "Authority of representation",
+      "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "‘Authority of representation’ means a body of rights that sets the scope within which the representative can act in the name of the principal."
+     }
+    },
+    "käsundisaaja": {
+     "en": "Mandatary",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-vos-632",
+      "cite": "Võlaõigusseadus § 632(3)",
+      "title": "Death or bankruptcy of mandator",
+      "url": "https://www.riigiteataja.ee/en/akt/530112026010",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "until such time as the mandatary becomes aware or ought to become aware of the death of the mandator"
+     }
+    }
    }
   },
   {
@@ -534,6 +592,51 @@
       ]
      }
     ]
+   },
+   "nameEn": {
+    "en": "Guardian (over an adult)",
+    "basis": "descriptive"
+   },
+   "localNamesEn": {
+    "eestkostja": {
+     "en": "Guardian",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-pks-203",
+      "cite": "Perekonnaseadus § 203(1)",
+      "title": "Prerequisites for establishment of guardianship",
+      "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "a court shall appoint a guardian to him or her on the basis of an application of the person"
+     }
+    },
+    "eestkoste": {
+     "en": "Guardianship",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-pks-203",
+      "cite": "Perekonnaseadus § 203(1)",
+      "title": "Prerequisites for establishment of guardianship",
+      "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "a court shall appoint a guardian to him or her on the basis of an application of the person"
+     }
+    },
+    "eestkostetav": {
+     "en": "Ward",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-pks-207",
+      "cite": "Perekonnaseadus § 207(1)",
+      "title": "Guardian as legal representative of ward",
+      "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "A guardian is the legal representative of a ward within the scope of its duties."
+     }
+    }
    }
   },
   {
@@ -643,6 +746,60 @@
       ]
      }
     ]
+   },
+   "nameEn": {
+    "en": "Successor",
+    "basis": "official",
+    "citation": {
+     "id": "ee-en-pars-4",
+     "cite": "Pärimisseadus § 4(1)",
+     "title": "Transfer of estate to successor",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-10",
+     "quote": "Upon the opening of a succession, the estate transfers to a successor."
+    }
+   },
+   "localNamesEn": {
+    "pärija": {
+     "en": "Successor",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-pars-4",
+      "cite": "Pärimisseadus § 4(1)",
+      "title": "Transfer of estate to successor",
+      "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "Upon the opening of a succession, the estate transfers to a successor."
+     }
+    },
+    "pärandvara": {
+     "en": "Estate",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-pars-147",
+      "cite": "Pärimisseadus § 147",
+      "title": "Legal relations of co-successors",
+      "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "If several successors have accepted the succession (co-successors), the estate is owned by the successors jointly"
+     }
+    },
+    "kaaspärijad": {
+     "en": "Co-successors",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-pars-147",
+      "cite": "Pärimisseadus § 147",
+      "title": "Legal relations of co-successors",
+      "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "If several successors have accepted the succession (co-successors), the estate is owned by the successors jointly"
+     }
+    }
    }
   },
   {
@@ -740,6 +897,34 @@
       ]
      }
     ]
+   },
+   "nameEn": {
+    "en": "Executor of will",
+    "basis": "official",
+    "citation": {
+     "id": "ee-en-pars-78",
+     "cite": "Pärimisseadus § 78(1)",
+     "title": "Appointment of executor of will",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-10",
+     "quote": "A testator may appoint in a will one or several persons as an executor of the will."
+    }
+   },
+   "localNamesEn": {
+    "testamenditäitja": {
+     "en": "Executor of will",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-pars-78",
+      "cite": "Pärimisseadus § 78(1)",
+      "title": "Appointment of executor of will",
+      "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "A testator may appoint in a will one or several persons as an executor of the will."
+     }
+    }
    }
   },
   {
@@ -749,7 +934,7 @@
    "name": "Pärandi hooldaja",
    "localNames": [
     "pärandi hooldaja",
-    "pärandvara valitseja"
+    "pärandvara hooldaja"
    ],
    "summary": "A court-nominated administrator of the estate, appointed as a management measure where the estate needs protecting. The court may direct possession, use and disposal, and appoints an enforcement agent to inventory the estate.",
    "lane": {
@@ -816,6 +1001,47 @@
       ]
      }
     ]
+   },
+   "nameEn": {
+    "en": "Administrator of estate",
+    "basis": "official",
+    "citation": {
+     "id": "ee-en-pars-113",
+     "cite": "Pärimisseadus § 113",
+     "title": "Performance of obligations by administrator of estate",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-10",
+     "quote": "Performance of obligations by administrator of estate"
+    }
+   },
+   "localNamesEn": {
+    "pärandi hooldaja": {
+     "en": "Administrator of estate",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-pars-113",
+      "cite": "Pärimisseadus § 113",
+      "title": "Performance of obligations by administrator of estate",
+      "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "Performance of obligations by administrator of estate"
+     }
+    },
+    "pärandvara hooldaja": {
+     "en": "Administrator of estate",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-pars-113",
+      "cite": "Pärimisseadus § 113",
+      "title": "Performance of obligations by administrator of estate",
+      "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "Performance of obligations by administrator of estate"
+     }
+    }
    }
   },
   {
@@ -914,6 +1140,38 @@
       ]
      }
     ]
+   },
+   "nameEn": {
+    "en": "The deceased donor's declaration of intention, and the relatives",
+    "basis": "descriptive"
+   },
+   "localNamesEn": {
+    "tahteavaldus": {
+     "en": "Declaration of intention",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-rkes-17",
+      "cite": "Rakkude, kudede ja elundite … seadus § 17",
+      "title": "Declaration of intention of deceased donor expressed during his or her lifetime",
+      "url": "https://www.riigiteataja.ee/en/akt/508012024006",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "Declaration of intention of deceased donor expressed during his or her lifetime"
+     }
+    },
+    "surnud doonor": {
+     "en": "Deceased donor",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-rkes-15",
+      "cite": "Rakkude, kudede ja elundite … seadus § 15",
+      "title": "Conditions for removal of cells, tissues and organs from deceased donor",
+      "url": "https://www.riigiteataja.ee/en/akt/508012024006",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "Conditions for removal of cells, tissues and organs from deceased donor"
+     }
+    }
    }
   }
  ],
@@ -994,7 +1252,20 @@
    "citations": [
     "ee-rkes-15",
     "ee-rkes-17"
-   ]
+   ],
+   "nameEn": {
+    "en": "Procurement, Handling and Transplantation of Cells, Tissues and Organs Act § 15",
+    "basis": "official",
+    "citation": {
+     "id": "ee-en-rkes-15",
+     "cite": "Rakkude, kudede ja elundite … seadus § 15",
+     "title": "Conditions for removal of cells, tissues and organs from deceased donor",
+     "url": "https://www.riigiteataja.ee/en/akt/508012024006",
+     "kind": "statute",
+     "retrieved": "2026-12-10",
+     "quote": "Conditions for removal of cells, tissues and organs from deceased donor"
+    }
+   }
   },
   "probateGrantName": {
    "value": "pärimistunnistus",
@@ -1004,7 +1275,20 @@
     "ee-pars-4",
     "ee-pars-176",
     "ee-pars-179"
-   ]
+   ],
+   "valueEn": {
+    "en": "Succession certificate",
+    "basis": "official",
+    "citation": {
+     "id": "ee-en-pars-171",
+     "cite": "Pärimisseadus § 171(1)",
+     "title": "Succession certificate",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-10",
+     "quote": "A notary shall authenticate a succession certificate if sufficient proof is provided concerning the right of succession of a successor"
+    }
+   }
   },
   "deceasedPersonalDataProtected": {
    "value": true,

@@ -13820,7 +13820,20 @@
     "citations": [
      "ee-rkes-15",
      "ee-rkes-17"
-    ]
+    ],
+    "nameEn": {
+     "en": "Procurement, Handling and Transplantation of Cells, Tissues and Organs Act § 15",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-rkes-15",
+      "cite": "Rakkude, kudede ja elundite … seadus § 15",
+      "title": "Conditions for removal of cells, tissues and organs from deceased donor",
+      "url": "https://www.riigiteataja.ee/en/akt/508012024006",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "Conditions for removal of cells, tissues and organs from deceased donor"
+     }
+    }
    },
    "probateGrantName": {
     "value": "pärimistunnistus",
@@ -13830,7 +13843,20 @@
      "ee-pars-4",
      "ee-pars-176",
      "ee-pars-179"
-    ]
+    ],
+    "valueEn": {
+     "en": "Succession certificate",
+     "basis": "official",
+     "citation": {
+      "id": "ee-en-pars-171",
+      "cite": "Pärimisseadus § 171(1)",
+      "title": "Succession certificate",
+      "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+      "kind": "statute",
+      "retrieved": "2026-12-10",
+      "quote": "A notary shall authenticate a succession certificate if sufficient proof is provided concerning the right of succession of a successor"
+     }
+    }
    },
    "deceasedPersonalDataProtected": {
     "value": true,

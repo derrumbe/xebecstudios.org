@@ -182,19 +182,23 @@ Everything below treats "someone dies" as the event that starts the chain, and u
 described the transmitter from MOSIP's model alone. There is now a companion dataset that records
 what actually happens: [Death
 Notification](https://xebecstudios.org/research/death-notification/) traces how a death is
-pronounced, certified, registered and then propagated, in 905 steps and 1,508 citations across 65
-jurisdictions and 25 countries, using the same jurisdiction ids as this reference so the two line
-up. Its 25 countries are this reference's 26 less Switzerland, which landed here the day before.
-Figures below are from its build at commit `cc584ab`, 28 October 2026.
+pronounced, certified, registered and then propagated, in 931 steps and 1,603 citations across 66
+jurisdictions and 27 countries, using the same jurisdiction ids as this reference so the two line
+up. Its country set now matches this reference's exactly: Switzerland and Estonia were added to it
+on 10 December 2026, and figures below are from its build at commit `e07fda1` of that date — except
+the four marked **not re-derived**, which are still the 28 October build's and are flagged where
+they appear.
 
 It changes three claims on this page, and not in the direction I expected.
 
 **1. Inside government this is a solved problem.** Registration propagates to the bodies that pay
-benefits and keep records **automatically in 22 of the 25 countries** — no family request, no
-certificate presented. The three exceptions are instructive rather than numerous: Mexico is
-`manual`, the United Kingdom is `single-request` (DWP is told on registration, but HMRC, HM Passport
-Office, DVLA, councils and public pension schemes only if the family uses Tell Us Once), and Rwanda
-could not be established. So the transmitter an SSF stream would need largely exists already, is
+benefits and keep records **automatically in 24 of the 26 countries** that record it — no family
+request, no certificate presented. The exceptions are instructive rather than numerous: of the two
+that record something else, Mexico is `manual` and the United Kingdom is `single-request` (DWP is
+told on registration, but HMRC, HM Passport Office, DVLA, councils and public pension schemes only
+if the family uses Tell Us Once); Rwanda is the twenty-seventh country and records no value, because
+its population registry receives each death automatically while the onward hops could not be
+established. So the transmitter an SSF stream would need largely exists already, is
 statutory, and runs today. It simply terminates at the edge of the state.
 
 **2. Across that edge there is mostly nothing, and where there is something it is bank-shaped.** An
@@ -266,7 +270,7 @@ defined and registered, not a basis to extend — which is why what follows is a
 
 | Legal event | Statute in this data | Who would transmit | What it needs |
 |---|---|---|---|
-| Death | every jurisdiction | a civil registry — automatic to government in 22 of 25 countries, but too early to know for a 40-hour deadline | no event type; deaths get **mis-recorded and revoked**, so it must be retractable; and no platform is a recipient anywhere |
+| Death | every jurisdiction | a civil registry — automatic to government in 24 of 26 countries, but too early to know for a 40-hour deadline | no event type; deaths get **mis-recorded and revoked**, so it must be retractable; and no platform is a recipient anywhere |
 | Incapacity determined | Iowa §633B.109(3); §144B.1(3) | a clinician, or a judge | no event type |
 | Capacity regained, authority revives | Iowa §633B.108(2); Utah §75A-9-117 | the court ending the conservatorship | **no reinstatement event at all** |
 | Conservator appointed | Iowa §633B.108(2) and five other states | a court | no event type — and see below, the same event has five different effects |
@@ -544,7 +548,7 @@ date.
   is not evidence of anything, because Virginia §54.1-2996 says non-registration does not affect
   validity; and RFC 9493 has no subject-identifier format for a deceased person. The **transmitter**
   question now has an evidence base rather than a model: propagation inside government is automatic
-  in 22 of 25 countries while no jurisdiction sends anything to a platform, so the ask is admission
+  in 24 of 26 countries while no jurisdiction sends anything to a platform, so the ask is admission
   to an existing statutory scheme, not a new pipe — and for Iowa's 40-hour deadline the registry is
   structurally too early to be the transmitter at all.
 - **W3C VC / Bitstring Status List** — test 4. A credential about a legal authority is a credential
@@ -574,10 +578,17 @@ incapacity, death or successor anywhere in the nine — are whole-text string se
 of the eKYC/IDA Authority draft were **not** pinned to a primary page and are marked accordingly —
 all three need checking before citation.
 
-The Death Notification figures are from that repository's build at commit `cc584ab`, 28 October
-2026, and are a snapshot of a dataset still growing. **Nothing here checks them** —
-a checker in the source repository can only see this reference's own data — so re-derive them from
-that repository rather than trusting the numbers here if anything turns on them. The DUAA s. 45 reading and Iowa Code §144.26
+The Death Notification figures are a snapshot of a dataset still growing, and **nothing here checks
+them** — a checker in the source repository can only see this reference's own data — so re-derive
+them from that repository rather than trusting the numbers here if anything turns on them. Most are
+from its build at commit `e07fda1`, 10 December 2026. Four are **not re-derived** and remain the
+28 October build's, because their published values could not be reproduced from the current build by
+any method that also reproduced the old ones: the push/pull/family split over mapped steps, the count
+of steps with no stated deadline, the total of open gaps, and the share of registration deadlines
+exceeding forty hours. `meta.flowTotals` in the current build gives fewer pushes than the published
+figure despite two jurisdictions having been added, which means the methodology differs rather than
+that the dataset shrank. Re-deriving those four needs the companion repository's own rollup, not a
+recount here. The DUAA s. 45 reading and Iowa Code §144.26
 were verified against the statutes; the other nine private-sector routes are characterised from the
 companion dataset's own notes and citations and were not independently re-read. The claim that no
 jurisdiction routes a death signal to a platform is a whole-corpus search of its private-stage
