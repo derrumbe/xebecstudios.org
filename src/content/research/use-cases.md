@@ -47,16 +47,16 @@ identifiers are the ones the mapping data uses, and the table below repeats them
 
 | Use case | Jurisdictions | Countries | Share | Roles that can carry it |
 |---|---|---|---|---|
-| `incapacity-account-access` | 62 | 26 | 100% | durable / springing POA, conservator, guardian, digital-assets fiduciary, supported decision-maker |
-| `deceased-administration` | 62 | 26 | 100% | executor, administrator, universal successor |
-| `incapacity-health-decisions` | 60 | 25 | 96% | health-care agent, default surrogate, guardian, supported decision-maker |
-| `deceased-small-estate` | 56 | 23 | 88% | small-estate affiant, universal successor |
-| `post-mortem-body` | 57 | 21 | 81% | disposition-of-remains agent, anatomical-gift agent |
+| `incapacity-account-access` | 63 | 27 | 100% | durable / springing POA, conservator, guardian, digital-assets fiduciary, supported decision-maker |
+| `deceased-administration` | 63 | 27 | 100% | executor, administrator, universal successor |
+| `incapacity-health-decisions` | 61 | 26 | 96% | health-care agent, default surrogate, guardian, supported decision-maker |
+| `deceased-small-estate` | 57 | 24 | 89% | small-estate affiant, universal successor |
+| `post-mortem-body` | 58 | 22 | 81% | disposition-of-remains agent, anatomical-gift agent |
 | `health-records-access` | 41 | 5 | 19% | health-records representative |
-| `benefits-and-tax` | 42 | 6 | 23% | benefits payee, tax representative, veterans fiduciary |
+| `benefits-and-tax` | 42 | 6 | 22% | benefits payee, tax representative, veterans fiduciary |
 | `deceased-digital-assets` | 34 | 4 | 15% | digital-assets fiduciary, online-tool designee |
-| `deceased-trust-held` | 32 | 2 | 8% | successor trustee |
-| `self-directed-ante-mortem` | 31 | 2 | 8% | online-tool designee |
+| `deceased-trust-held` | 32 | 2 | 7% | successor trustee |
+| `self-directed-ante-mortem` | 31 | 2 | 7% | online-tool designee |
 
 France sits oddly in that last row and deserves calling out, because it is the only jurisdiction in
 the set that **compels** the mechanism rather than recognising it: art. 85 III of Loi 78-17 obliges
