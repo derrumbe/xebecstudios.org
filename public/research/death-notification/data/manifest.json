@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built": "2026-11-12",
+  "built": "2026-12-10",
   "stages": [
    "pronounce",
    "certify",
@@ -104,25 +104,25 @@
   ],
   "flowTotals": {
    "government": {
-    "push": 226,
+    "push": 236,
     "pull": 42,
     "family": 48,
     "unknown": 6
    },
    "private": {
     "push": 5,
-    "pull": 46,
+    "pull": 49,
     "family": 20,
     "unknown": 0
    },
    "pushLatency": {
-    "days": 30,
+    "days": 37,
     "week": 11,
     "month": 55,
     "quarter": 10,
     "year": 9,
-    "asap": 6,
-    "unspecified": 99,
+    "asap": 7,
+    "unspecified": 101,
     "none": 11
    },
    "pushLatencySteps": {
@@ -138,6 +138,30 @@
      [
       "br-national",
       "Registry sends the death to the INSS through SIRC within one business day"
+     ],
+     [
+      "ch-national",
+      "The commune's residents' register is told"
+     ],
+     [
+      "ch-national",
+      "The central compensation office is told for old-age and survivors' insurance"
+     ],
+     [
+      "ch-national",
+      "The Federal Statistical Office receives the data automatically"
+     ],
+     [
+      "ch-national",
+      "The police information system is updated automatically"
+     ],
+     [
+      "ch-national",
+      "The child protection authority is told"
+     ],
+     [
+      "ch-national",
+      "A foreign national's death is reported to their consulate"
      ],
      [
       "de-federal",
@@ -162,6 +186,10 @@
      [
       "de-federal",
       "Probate courts and notaries report to the inheritance-tax office"
+     ],
+     [
+      "ee-national",
+      "The population register is the government's single source, and a certificate may not be demanded"
      ],
      [
       "fr-national",
@@ -606,6 +634,10 @@
       "Police notify social insurance agencies of deaths"
      ],
      [
+      "ee-national",
+      "Causes of death reach the Causes of Death Registry"
+     ],
+     [
       "uk-national",
       "Local registrar sends death particulars to DWP"
      ],
@@ -720,6 +752,10 @@
       "RAMQ supplies dates of death to the Chief Electoral Officer"
      ],
      [
+      "ch-national",
+      "Further federal and cantonal reporting duties are reserved"
+     ],
+     [
       "de-federal",
       "Standesamt notifies the Zentrales Testamentsregister"
      ],
@@ -746,6 +782,10 @@
      [
       "dk-national",
       "Insurers and pension funds also receive the surviving spouse's details on death"
+     ],
+     [
+      "ee-national",
+      "The register tells the municipality or court where the deceased held custody or guardianship"
      ],
      [
       "es-national",
@@ -1183,6 +1223,15 @@
    ]
   },
   {
+   "id": "ee",
+   "iso": "EE",
+   "name": "Estonia",
+   "region": "Europe",
+   "jurisdictions": [
+    "ee-national"
+   ]
+  },
+  {
    "id": "fi",
    "iso": "FI",
    "name": "Finland",
@@ -1252,6 +1301,15 @@
    "region": "Europe",
    "jurisdictions": [
     "se-national"
+   ]
+  },
+  {
+   "id": "ch",
+   "iso": "CH",
+   "name": "Switzerland",
+   "region": "Europe",
+   "jurisdictions": [
+    "ch-national"
    ]
   },
   {
@@ -1699,6 +1757,36 @@
    }
   },
   {
+   "id": "ch-national",
+   "name": "Switzerland",
+   "country": "ch",
+   "level": "national",
+   "layer": null,
+   "steps": 16,
+   "citations": 18,
+   "unverified": 0,
+   "features": {
+    "registrationDeadlineDays": 2,
+    "informantDuty": "mixed",
+    "medicalExaminerScrutiny": false,
+    "electronicRegistration": "partial",
+    "centralPopulationRegister": true,
+    "governmentPropagation": "automatic",
+    "certificateAccess": "restricted",
+    "privateSectorVerification": "limited"
+   },
+   "flow": {
+    "recipients": {
+     "banks": "pull",
+     "local-government": "push",
+     "other-government": "push",
+     "police": "push",
+     "social-security": "push",
+     "statistics": "push"
+    }
+   }
+  },
+  {
    "id": "cn-national",
    "name": "China (mainland)",
    "country": "cn",
@@ -1784,6 +1872,35 @@
      "population-register": "push",
      "social-security": "push",
      "tax": "push"
+    }
+   }
+  },
+  {
+   "id": "ee-national",
+   "name": "Estonia",
+   "country": "ee",
+   "level": "national",
+   "layer": null,
+   "steps": 13,
+   "citations": 19,
+   "unverified": 0,
+   "features": {
+    "registrationDeadlineDays": 7,
+    "informantDuty": "mixed",
+    "medicalExaminerScrutiny": false,
+    "electronicRegistration": "full",
+    "centralPopulationRegister": true,
+    "governmentPropagation": "automatic",
+    "certificateAccess": "restricted",
+    "privateSectorVerification": "yes"
+   },
+   "flow": {
+    "recipients": {
+     "banks": "pull",
+     "local-government": "push",
+     "other-government": "push",
+     "private-verifiers": "pull",
+     "statistics": "push"
     }
    }
   },
