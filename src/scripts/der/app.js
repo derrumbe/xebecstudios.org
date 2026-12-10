@@ -2094,6 +2094,39 @@
       + out + '</svg>';
   }
 
+  function figPowerPastDeath() {
+    const phases = ['capable', 'incapacitated', 'deceased', 'administration'];
+    const gap = 6, top = 28, bw = (FIG_W - (phases.length - 1) * gap) / phases.length;
+    let out = `<text x="0" y="12" class="fig-t">The principal\u2019s phases</text>`;
+    phases.forEach((label, i) => {
+      const x = i * (bw + gap);
+      out += `<rect x="${x}" y="${top}" width="${bw}" height="18" rx="3" fill="none" `
+        + `stroke="var(--dormant)" stroke-width="1"/>`
+        + `<text x="${x + bw / 2}" y="${top + 13}" text-anchor="middle" class="fig-l">`
+        + `${esc(label)}</text>`;
+    });
+    const y2 = top + 44;
+    out += `<text x="0" y="${y2}" class="fig-t">TS\u00dcS \u00a7125(3) and V\u00d5S \u00a7632(1): `
+      + `the authority runs straight through</text>`;
+    out += `<rect x="0" y="${y2 + 10}" width="${FIG_W}" height="22" rx="3" fill="var(--accent)"/>`
+      + `<text x="${FIG_W / 2}" y="${y2 + 25}" text-anchor="middle" class="fig-l" `
+      + `fill="var(--bg)">volitus \u2014 presumed to survive the principal\u2019s death</text>`;
+    const y3 = y2 + 56;
+    const regW = FIG_W * (phases.length - 2) / phases.length;
+    out += `<text x="0" y="${y3}" class="fig-t">P\u00e4rS \u00a7179: the register anyone may read, `
+      + `once death is certified</text>`;
+    out += `<rect x="${FIG_W - regW}" y="${y3 + 10}" width="${regW}" height="22" rx="3" `
+      + `fill="none" stroke="var(--dormant)" stroke-width="1.5" stroke-dasharray="3 3"/>`
+      + `<text x="${FIG_W - regW / 2}" y="${y3 + 25}" text-anchor="middle" class="fig-l">`
+      + `succession instruments \u2014 informative only</text>`;
+    const y4 = y3 + 52;
+    out += `<text x="0" y="${y4}" class="fig-t">The live authority is the one the open register `
+      + `does not record.</text>`;
+    return svgOpen(y4 + 10,
+      'An Estonian power of attorney is presumed to survive the principal\u2019s death, so one bar runs unbroken across all four phases \u2014 capable, incapacitated, deceased and administration. Below it the succession register, which section 179 opens to anyone once death is certified, covers only the phases after death and holds wills, succession contracts and succession certificates, whose entries section 176 paragraph 1 calls informative. Powers of attorney are not in it, so the one authority still live after death is the one the open register does not record')
+      + out + '</svg>';
+  }
+
   function findingFigure(n, ctx) {
     const { feat, canon, countries } = ctx;
     const count = (key, pred) => {
@@ -2164,6 +2197,7 @@
       case 16: return figWrap(figFreshness(), 'How long the finding underneath the authority stays good.');
       case 17: return figWrap(figTermination(), 'One event, five rules across eight jurisdictions \u2014 and the uniform text, where taken verbatim, is the only thing two of them agree on.');
       case 18: return figWrap(figSecurity(), 'Where the law moves liability, and where Missouri asks for collateral instead.');
+      case 24: return figWrap(figPowerPastDeath(), 'Estonia\u2019s power of attorney runs past the death; the register that anyone may read covers succession instruments instead, and says its own entries are informative.');
       case 23: return figWrap(figChainAndGap(), 'Switzerland records and propagates the start of the authority in four steps, and records its end not at all.');
       case 22: return figWrap(figTwoRegisters(), 'The components \u00a715 says no jurisdiction assembles, scored against Austria\u2019s two registers: the organ one has all four, the representation one has only legal effect.');
       case 21: return figWrap(figCustodyChain(), 'The presumption travels with the instrument: Indiana \u00a730-5-11-10(e) does not let it decay across custodians, and \u00a730-5-11-8 sets the floor on how long the record is kept.');

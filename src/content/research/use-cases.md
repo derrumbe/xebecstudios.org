@@ -1,6 +1,6 @@
 ---
 title: 'Use cases across jurisdictions'
-description: 'What a platform actually faces, use case by use case, across 62 jurisdictions: which legal roles can carry each one, how far each reaches, and why high coverage is not the same as interoperability.'
+description: 'What a platform actually faces, use case by use case, across 63 jurisdictions: which legal roles can carry each one, how far each reaches, and why high coverage is not the same as interoperability.'
 section: 'digital-estate-standards'
 order: 1
 standing: 'Analysis. Every legal claim is carried from the sourced reference.'
@@ -47,16 +47,16 @@ identifiers are the ones the mapping data uses, and the table below repeats them
 
 | Use case | Jurisdictions | Countries | Share | Roles that can carry it |
 |---|---|---|---|---|
-| `incapacity-account-access` | 62 | 26 | 100% | durable / springing POA, conservator, guardian, digital-assets fiduciary, supported decision-maker |
-| `deceased-administration` | 62 | 26 | 100% | executor, administrator, universal successor |
-| `incapacity-health-decisions` | 60 | 25 | 96% | health-care agent, default surrogate, guardian, supported decision-maker |
-| `deceased-small-estate` | 56 | 23 | 88% | small-estate affiant, universal successor |
-| `post-mortem-body` | 57 | 21 | 81% | disposition-of-remains agent, anatomical-gift agent |
+| `incapacity-account-access` | 63 | 27 | 100% | durable / springing POA, conservator, guardian, digital-assets fiduciary, supported decision-maker |
+| `deceased-administration` | 63 | 27 | 100% | executor, administrator, universal successor |
+| `incapacity-health-decisions` | 61 | 26 | 96% | health-care agent, default surrogate, guardian, supported decision-maker |
+| `deceased-small-estate` | 57 | 24 | 89% | small-estate affiant, universal successor |
+| `post-mortem-body` | 58 | 22 | 81% | disposition-of-remains agent, anatomical-gift agent |
 | `health-records-access` | 41 | 5 | 19% | health-records representative |
-| `benefits-and-tax` | 42 | 6 | 23% | benefits payee, tax representative, veterans fiduciary |
+| `benefits-and-tax` | 42 | 6 | 22% | benefits payee, tax representative, veterans fiduciary |
 | `deceased-digital-assets` | 34 | 4 | 15% | digital-assets fiduciary, online-tool designee |
-| `deceased-trust-held` | 32 | 2 | 8% | successor trustee |
-| `self-directed-ante-mortem` | 31 | 2 | 8% | online-tool designee |
+| `deceased-trust-held` | 32 | 2 | 7% | successor trustee |
+| `self-directed-ante-mortem` | 31 | 2 | 7% | online-tool designee |
 
 France sits oddly in that last row and deserves calling out, because it is the only jurisdiction in
 the set that **compels** the mechanism rather than recognising it: art. 85 III of Loi 78-17 obliges
@@ -91,18 +91,27 @@ The other eight rows are real.
 - a **small-estate affidavit**, a common-law device recorded in 6 countries, where the claimant
   swears a statement and hands it to whoever holds the asset; and
 - **universal succession**, under which the heirs hold the estate from the moment of death, with no
-  document to present at all. The 17 countries are Argentina, Brazil, China, Denmark, Finland,
-  France, Germany, Italy, Japan, Mauritius, Mexico, the Netherlands, Rwanda, South Korea, Spain,
-  Sweden and Switzerland — a list worth reading, because it is not simply "civil-law Europe": it
-  spans four continents and includes two of the three African jurisdictions in the set.
+  document to present at all. The 18 countries are Argentina, Brazil, China, Denmark, Estonia,
+  Finland, France, Germany, Italy, Japan, Mauritius, Mexico, the Netherlands, Rwanda, South Korea,
+  Spain, Sweden and Switzerland — a list worth reading, because it is not simply "civil-law
+  Europe": it spans four continents and includes two of the three African jurisdictions in the set.
 
-**Austria is an eighteenth universal-succession country and belongs in neither group**, which is the
+**Austria is a nineteenth universal-succession country and belongs in neither group**, which is the
 trap for anyone building to the two-mechanism model above. The heir takes the estate as a whole, so
 it is not an affidavit jurisdiction — but §797 ABGB forbids taking possession of an estate on one's
 own authority, and title passes only on a court order, the *Einantwortung*. So there **is** a
 document, it is neither a grant to a representative nor an affidavit, and between death and that
 order §810 lets whichever heir can prove entitlement administer. A flow that branches on
 "civil law: expect nothing" is wrong in Austria.
+
+Estonia is the mirror of that trap rather than a repeat of it. It is a plain universal-succession
+country — §4 PärS transfers the estate at the opening of the succession, and a successor who does
+not renounce within three months is deemed to have accepted — and it *also* issues a document, the
+notarial *pärimistunnistus*. But the certificate proves the right of succession and its extent; it
+does not confer it, because the estate has already passed. So the presence of a document says
+nothing on its own about whether a claimant needed one to become entitled, and a flow that treats
+"a certificate exists" as "a grant is required" is wrong in Estonia for the opposite reason it is
+wrong in Austria.
 
 **Switzerland is the control that shows Austria is the exception and not the rule**, which matters
 because two German-speaking civil-law neighbours answer this oppositely. ZGB Art. 560 is the clean

@@ -4,8 +4,8 @@
    "id": "personal-representative-administrator",
    "label": "Administrator",
    "definition": "The personal representative the law or a court supplies where the deceased named nobody, or nobody named can act.",
-   "jurisdictionCount": 58,
-   "countryCount": 22,
+   "jurisdictionCount": 59,
+   "countryCount": 23,
    "citations": {
     "mu-cur-4": {
      "id": "mu-cur-4",
@@ -938,6 +938,22 @@
      "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40173029/NOR40173029.html",
      "kind": "statute",
      "retrieved": "2026-10-27"
+    },
+    "ee-pars-112": {
+     "id": "ee-pars-112",
+     "cite": "Pärimisseadus § 112(1)",
+     "title": "Administration of estate",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-pars-115": {
+     "id": "ee-pars-115",
+     "cite": "Pärimisseadus § 115",
+     "title": "Termination of measures for management of estate",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
     },
     "ch-zgb-554": {
      "id": "ch-zgb-554",
@@ -4739,6 +4755,55 @@
      "citations": [
       "at-abgb-810",
       "at-abgb-819"
+     ]
+    },
+    {
+     "jurisdiction": "ee-national",
+     "jurisdictionName": "Estonia",
+     "label": "Estonia",
+     "country": "Estonia",
+     "region": "Other",
+     "roleId": "ee-parandi-hooldaja",
+     "roleName": "Pärandi hooldaja",
+     "localNames": [
+      "pärandi hooldaja",
+      "pärandvara valitseja"
+     ],
+     "nameEn": null,
+     "summary": "A court-nominated administrator of the estate, appointed as a management measure where the estate needs protecting. The court may direct possession, use and disposal, and appoints an enforcement agent to inventory the estate.",
+     "group": "estate",
+     "stateSpecific": false,
+     "unverified": false,
+     "baselineOf": true,
+     "differsFromModel": false,
+     "lane": {
+      "assigned": {
+       "event": "Court nominates an administrator as a measure for managing the estate",
+       "phase": "deceased",
+       "citations": [
+        "ee-pars-112"
+       ]
+      },
+      "starts": {
+       "event": "On nomination by the court",
+       "phase": "deceased",
+       "citations": [
+        "ee-pars-112"
+       ]
+      },
+      "ends": [
+       {
+        "event": "Court terminates the management measures",
+        "phase": "administration",
+        "citations": [
+         "ee-pars-115"
+        ]
+       }
+      ]
+     },
+     "citations": [
+      "ee-pars-112",
+      "ee-pars-115"
      ]
     },
     {
@@ -23160,8 +23225,8 @@
    "id": "anatomical-gift-agent",
    "label": "Donation decision maker",
    "definition": "The person who may authorise or refuse donation of organs, tissue or the body, including under deemed-consent regimes.",
-   "jurisdictionCount": 59,
-   "countryCount": 21,
+   "jurisdictionCount": 60,
+   "countryCount": 22,
    "citations": {
     "za-nha-62-1": {
      "id": "za-nha-62-1",
@@ -23830,6 +23895,22 @@
      "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40203870/NOR40203870.html",
      "kind": "statute",
      "retrieved": "2026-10-27"
+    },
+    "ee-rkes-17": {
+     "id": "ee-rkes-17",
+     "cite": "Rakkude, kudede ja elundite … seadus § 17(1)",
+     "title": "Declaration of intention of deceased donor",
+     "url": "https://www.riigiteataja.ee/en/akt/508012024006",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-rkes-15": {
+     "id": "ee-rkes-15",
+     "cite": "Rakkude, kudede ja elundite … seadus § 15(1)",
+     "title": "Conditions for removal from deceased donor",
+     "url": "https://www.riigiteataja.ee/en/akt/508012024006",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
     },
     "ch-txg-8-6": {
      "id": "ch-txg-8-6",
@@ -27238,6 +27319,55 @@
      ]
     },
     {
+     "jurisdiction": "ee-national",
+     "jurisdictionName": "Estonia",
+     "label": "Estonia",
+     "country": "Estonia",
+     "region": "Other",
+     "roleId": "ee-donor-tahteavaldus",
+     "roleName": "Surnud doonori tahteavaldus ja lähedased",
+     "localNames": [
+      "tahteavaldus",
+      "surnud doonor"
+     ],
+     "nameEn": null,
+     "summary": "Donation rests on the deceased's own declaration, recorded in the national health information system. Where none is recorded, removal is permitted unless information shows the person objected, and relatives are asked in a fixed order to establish what the deceased intended rather than to decide for them.",
+     "group": "remains",
+     "stateSpecific": false,
+     "unverified": false,
+     "baselineOf": true,
+     "differsFromModel": false,
+     "lane": {
+      "assigned": {
+       "event": "Person confirms the intention through the health information system or otherwise clearly",
+       "phase": "capable",
+       "citations": [
+        "ee-rkes-17"
+       ]
+      },
+      "starts": {
+       "event": "On death, once death is established",
+       "phase": "deceased",
+       "citations": [
+        "ee-rkes-15"
+       ]
+      },
+      "ends": [
+       {
+        "event": "Removal carried out, or the procurement decision is closed",
+        "phase": "deceased",
+        "citations": [
+         "ee-rkes-15"
+        ]
+       }
+      ]
+     },
+     "citations": [
+      "ee-rkes-17",
+      "ee-rkes-15"
+     ]
+    },
+    {
      "jurisdiction": "ch-national",
      "jurisdictionName": "Switzerland — federal law",
      "label": "Switzerland — federal law",
@@ -27396,8 +27526,8 @@
    "id": "financial-poa-durable",
    "label": "Durable financial power of attorney",
    "definition": "An agent appointed by the person while capable, whose authority over property and money survives the person losing capacity.",
-   "jurisdictionCount": 55,
-   "countryCount": 18,
+   "jurisdictionCount": 56,
+   "countryCount": 19,
    "citations": {
     "cn-cc-33": {
      "id": "cn-cc-33",
@@ -29192,6 +29322,62 @@
      "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40269688/NOR40269688.html",
      "kind": "statute",
      "retrieved": "2026-10-27"
+    },
+    "ee-tsus-118": {
+     "id": "ee-tsus-118",
+     "cite": "Tsiviilseadustiku üldosa seadus § 118(1)",
+     "title": "Grant of authority to represent the principal",
+     "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-tsus-117": {
+     "id": "ee-tsus-117",
+     "cite": "Tsiviilseadustiku üldosa seadus § 117(2)",
+     "title": "Authority of representation",
+     "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-tsus-126": {
+     "id": "ee-tsus-126",
+     "cite": "Tsiviilseadustiku üldosa seadus § 126(1)",
+     "title": "Revocation of authority to represent the principal",
+     "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-tsus-125-4": {
+     "id": "ee-tsus-125-4",
+     "cite": "Tsiviilseadustiku üldosa seadus § 125(4)",
+     "title": "Grounds for the authority of representation coming to an end",
+     "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-tsus-125": {
+     "id": "ee-tsus-125",
+     "cite": "Tsiviilseadustiku üldosa seadus § 125(3)",
+     "title": "Grounds for the authority of representation coming to an end",
+     "url": "https://www.riigiteataja.ee/en/akt/523012025003",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-vos-632": {
+     "id": "ee-vos-632",
+     "cite": "Võlaõigusseadus § 632(1)",
+     "title": "Death or bankruptcy of mandator",
+     "url": "https://www.riigiteataja.ee/en/akt/530112026010",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-vos-632-3": {
+     "id": "ee-vos-632-3",
+     "cite": "Võlaõigusseadus § 632(3)",
+     "title": "Death or bankruptcy of mandator",
+     "url": "https://www.riigiteataja.ee/en/akt/530112026010",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
     }
    },
    "jurisdictions": [
@@ -33214,6 +33400,79 @@
       "at-no-140h-zeugnis",
       "at-abgb-246"
      ]
+    },
+    {
+     "jurisdiction": "ee-national",
+     "jurisdictionName": "Estonia",
+     "label": "Estonia",
+     "country": "Estonia",
+     "region": "Other",
+     "roleId": "ee-volitus",
+     "roleName": "Esindaja volituse alusel",
+     "localNames": [
+      "volitus",
+      "volikiri",
+      "esindaja",
+      "käsundisaaja"
+     ],
+     "nameEn": null,
+     "summary": "A representative authorised by the principal. Estonia has no separate enduring instrument: the ordinary authorisation already runs through incapacity, because no capacity-based ground ends it, and it is presumed to survive the principal's death as well.",
+     "group": "financial",
+     "stateSpecific": false,
+     "unverified": false,
+     "baselineOf": true,
+     "differsFromModel": false,
+     "lane": {
+      "assigned": {
+       "event": "Principal manifests the intention to grant authority",
+       "phase": "capable",
+       "citations": [
+        "ee-tsus-118",
+        "ee-tsus-117"
+       ]
+      },
+      "starts": {
+       "event": "On grant, unless the grant says otherwise",
+       "phase": "capable",
+       "citations": [
+        "ee-tsus-118"
+       ]
+      },
+      "ends": [
+       {
+        "event": "Revocation by the principal, at any time",
+        "phase": "capable",
+        "citations": [
+         "ee-tsus-126"
+        ]
+       },
+       {
+        "event": "Death, bankruptcy or guardianship of the representative (presumed)",
+        "phase": "capable",
+        "citations": [
+         "ee-tsus-125-4"
+        ]
+       },
+       {
+        "event": "Discharge of the underlying authorisation agreement — not the principal's death by itself",
+        "phase": "deceased",
+        "citations": [
+         "ee-tsus-125",
+         "ee-vos-632",
+         "ee-vos-632-3"
+        ]
+       }
+      ]
+     },
+     "citations": [
+      "ee-tsus-118",
+      "ee-tsus-117",
+      "ee-tsus-126",
+      "ee-tsus-125-4",
+      "ee-tsus-125",
+      "ee-vos-632",
+      "ee-vos-632-3"
+     ]
     }
    ]
   },
@@ -33221,8 +33480,8 @@
    "id": "personal-representative-executor",
    "label": "Executor",
    "definition": "The personal representative the deceased themselves named, usually in a will.",
-   "jurisdictionCount": 62,
-   "countryCount": 26,
+   "jurisdictionCount": 63,
+   "countryCount": 27,
    "citations": {
     "mu-cc-1030": {
      "id": "mu-cc-1030",
@@ -34566,6 +34825,22 @@
      "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40173029/NOR40173029.html",
      "kind": "statute",
      "retrieved": "2026-10-27"
+    },
+    "ee-pars-78": {
+     "id": "ee-pars-78",
+     "cite": "Pärimisseadus § 78(1)",
+     "title": "Appointment of executor of will",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-pars-81": {
+     "id": "ee-pars-81",
+     "cite": "Pärimisseadus § 81(1)",
+     "title": "Rights and obligations of executor of will",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
     },
     "ch-zgb-517": {
      "id": "ch-zgb-517",
@@ -38736,6 +39011,54 @@
      ]
     },
     {
+     "jurisdiction": "ee-national",
+     "jurisdictionName": "Estonia",
+     "label": "Estonia",
+     "country": "Estonia",
+     "region": "Other",
+     "roleId": "ee-testamenditaitja",
+     "roleName": "Testamenditäitja",
+     "localNames": [
+      "testamenditäitja"
+     ],
+     "nameEn": null,
+     "summary": "An executor named in the will, who performs the duties the law sets unless the will provides otherwise and who also carries the obligations of an administrator of the estate. A notary authenticates a certificate stating the executor's powers.",
+     "group": "estate",
+     "stateSpecific": false,
+     "unverified": false,
+     "baselineOf": true,
+     "differsFromModel": false,
+     "lane": {
+      "assigned": {
+       "event": "Testator appoints an executor, or an alternative executor, in the will",
+       "phase": "capable",
+       "citations": [
+        "ee-pars-78"
+       ]
+      },
+      "starts": {
+       "event": "On acceptance of the duty after the succession opens",
+       "phase": "deceased",
+       "citations": [
+        "ee-pars-81"
+       ]
+      },
+      "ends": [
+       {
+        "event": "Completion of the duties, or release by the court",
+        "phase": "administration",
+        "citations": [
+         "ee-pars-81"
+        ]
+       }
+      ]
+     },
+     "citations": [
+      "ee-pars-78",
+      "ee-pars-81"
+     ]
+    },
+    {
      "jurisdiction": "ch-national",
      "jurisdictionName": "Switzerland — federal law",
      "label": "Switzerland — federal law",
@@ -38894,8 +39217,8 @@
    "id": "guardian-person",
    "label": "Guardian of the person",
    "definition": "A personal decision maker appointed by a court or tribunal, rather than by the person.",
-   "jurisdictionCount": 56,
-   "countryCount": 19,
+   "jurisdictionCount": 57,
+   "countryCount": 20,
    "citations": {
     "rw-pf-139": {
      "id": "rw-pf-139",
@@ -40149,6 +40472,38 @@
      "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40193048/NOR40193048.html",
      "kind": "statute",
      "retrieved": "2026-10-27"
+    },
+    "ee-pks-203-1": {
+     "id": "ee-pks-203-1",
+     "cite": "Perekonnaseadus § 203(1)",
+     "title": "Prerequisites for establishment of guardianship",
+     "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-pks-207": {
+     "id": "ee-pks-207",
+     "cite": "Perekonnaseadus § 207(1)",
+     "title": "Guardian as legal representative of ward",
+     "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-pks-203": {
+     "id": "ee-pks-203",
+     "cite": "Perekonnaseadus § 203(2)",
+     "title": "Prerequisites for establishment of guardianship",
+     "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-pks-206": {
+     "id": "ee-pks-206",
+     "cite": "Perekonnaseadus § 206",
+     "title": "Obligations of guardian",
+     "url": "https://www.riigiteataja.ee/en/akt/516052025002",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
     },
     "ch-zgb-390": {
      "id": "ch-zgb-390",
@@ -43891,6 +44246,66 @@
       "at-abgb-245",
       "at-abgb-246",
       "at-abgb-242"
+     ]
+    },
+    {
+     "jurisdiction": "ee-national",
+     "jurisdictionName": "Estonia",
+     "label": "Estonia",
+     "country": "Estonia",
+     "region": "Other",
+     "roleId": "ee-eestkostja",
+     "roleName": "Eestkostja (täisealise üle)",
+     "localNames": [
+      "eestkostja",
+      "eestkoste",
+      "eestkostetav"
+     ],
+     "nameEn": null,
+     "summary": "A court-appointed guardian for an adult permanently unable to understand or direct their actions. One appointment covers both personal and proprietary matters, limited to the functions the court finds necessary, and it is subsidiary to any authorisation already granted.",
+     "group": "court",
+     "stateSpecific": false,
+     "unverified": false,
+     "baselineOf": true,
+     "differsFromModel": false,
+     "lane": {
+      "assigned": {
+       "event": "Court appoints a guardian on application or on its own initiative",
+       "phase": "incapacitated",
+       "citations": [
+        "ee-pks-203-1"
+       ]
+      },
+      "starts": {
+       "event": "On appointment, within the scope of the functions set by the court",
+       "phase": "incapacitated",
+       "citations": [
+        "ee-pks-207",
+        "ee-pks-203"
+       ]
+      },
+      "ends": [
+       {
+        "event": "Court terminates or restricts the guardianship",
+        "phase": "incapacitated",
+        "citations": [
+         "ee-pks-206"
+        ]
+       },
+       {
+        "event": "Death of the ward",
+        "phase": "deceased",
+        "citations": [
+         "ee-pks-206"
+        ]
+       }
+      ]
+     },
+     "citations": [
+      "ee-pks-203-1",
+      "ee-pks-207",
+      "ee-pks-203",
+      "ee-pks-206"
      ]
     },
     {
@@ -53349,8 +53764,8 @@
    "id": "universal-successor-heir",
    "label": "Heir by universal succession",
    "definition": "An heir who takes the estate as a whole at the moment of death, without any grant and without a default executor.",
-   "jurisdictionCount": 18,
-   "countryCount": 18,
+   "jurisdictionCount": 19,
+   "countryCount": 19,
    "citations": {
     "mu-cc-724": {
      "id": "mu-cc-724",
@@ -53678,6 +54093,38 @@
      "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40172829/NOR40172829.html",
      "kind": "statute",
      "retrieved": "2026-10-27"
+    },
+    "ee-pars-130": {
+     "id": "ee-pars-130",
+     "cite": "Pärimisseadus § 130(1)",
+     "title": "Transfer of rights and obligations of bequeather",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-pars-4": {
+     "id": "ee-pars-4",
+     "cite": "Pärimisseadus § 4(1)",
+     "title": "Transfer of estate to successor",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-pars-119": {
+     "id": "ee-pars-119",
+     "cite": "Pärimisseadus § 119(1)",
+     "title": "Term for renunciation",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
+    },
+    "ee-pars-147": {
+     "id": "ee-pars-147",
+     "cite": "Pärimisseadus § 147",
+     "title": "Legal relations of co-successors",
+     "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+     "kind": "statute",
+     "retrieved": "2026-12-09"
     },
     "ch-zgb-560": {
      "id": "ch-zgb-560",
@@ -54581,6 +55028,59 @@
       "at-abgb-797",
       "at-abgb-819",
       "at-abgb-547"
+     ]
+    },
+    {
+     "jurisdiction": "ee-national",
+     "jurisdictionName": "Estonia",
+     "label": "Estonia",
+     "country": "Estonia",
+     "region": "Other",
+     "roleId": "ee-parija",
+     "roleName": "Pärija",
+     "localNames": [
+      "pärija",
+      "pärandvara",
+      "kaaspärijad"
+     ],
+     "nameEn": null,
+     "summary": "The estate transfers to the successor at the opening of the succession. Acceptance is the default: a successor who does not renounce within three months is deemed to have accepted, and co-successors then hold the estate jointly.",
+     "group": "estate",
+     "stateSpecific": false,
+     "unverified": false,
+     "baselineOf": true,
+     "differsFromModel": false,
+     "lane": {
+      "assigned": {
+       "event": "By will, succession contract or intestate entitlement",
+       "phase": "capable",
+       "citations": [
+        "ee-pars-130"
+       ]
+      },
+      "starts": {
+       "event": "On the opening of the succession, that is on death",
+       "phase": "deceased",
+       "citations": [
+        "ee-pars-4"
+       ]
+      },
+      "ends": [
+       {
+        "event": "Renunciation within three months, or distribution of the estate",
+        "phase": "administration",
+        "citations": [
+         "ee-pars-119",
+         "ee-pars-147"
+        ]
+       }
+      ]
+     },
+     "citations": [
+      "ee-pars-130",
+      "ee-pars-4",
+      "ee-pars-119",
+      "ee-pars-147"
      ]
     },
     {
