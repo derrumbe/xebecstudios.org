@@ -1454,9 +1454,21 @@
      "roleName": "Pärandi hooldaja",
      "localNames": [
       "pärandi hooldaja",
-      "pärandvara valitseja"
+      "pärandvara hooldaja"
      ],
-     "nameEn": null,
+     "nameEn": {
+      "en": "Administrator of estate",
+      "basis": "official",
+      "citation": {
+       "id": "ee-en-pars-113",
+       "cite": "Pärimisseadus § 113",
+       "title": "Performance of obligations by administrator of estate",
+       "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+       "kind": "statute",
+       "retrieved": "2026-12-10",
+       "quote": "Performance of obligations by administrator of estate"
+      }
+     },
      "summary": "A court-nominated administrator of the estate, appointed as a management measure where the estate needs protecting. The court may direct possession, use and disposal, and appoints an enforcement agent to inventory the estate.",
      "group": "estate",
      "stateSpecific": false,
@@ -24284,7 +24296,10 @@
       "tahteavaldus",
       "surnud doonor"
      ],
-     "nameEn": null,
+     "nameEn": {
+      "en": "The deceased donor's declaration of intention, and the relatives",
+      "basis": "descriptive"
+     },
      "summary": "Donation rests on the deceased's own declaration, recorded in the national health information system. Where none is recorded, removal is permitted unless information shows the person objected, and relatives are asked in a fixed order to establish what the deceased intended rather than to decide for them.",
      "group": "remains",
      "stateSpecific": false,
@@ -29814,7 +29829,10 @@
       "esindaja",
       "käsundisaaja"
      ],
-     "nameEn": null,
+     "nameEn": {
+      "en": "Representative under an authorisation",
+      "basis": "descriptive"
+     },
      "summary": "A representative authorised by the principal. Estonia has no separate enduring instrument: the ordinary authorisation already runs through incapacity, because no capacity-based ground ends it, and it is presumed to survive the principal's death as well.",
      "group": "financial",
      "stateSpecific": false,
@@ -35425,7 +35443,19 @@
      "localNames": [
       "testamenditäitja"
      ],
-     "nameEn": null,
+     "nameEn": {
+      "en": "Executor of will",
+      "basis": "official",
+      "citation": {
+       "id": "ee-en-pars-78",
+       "cite": "Pärimisseadus § 78(1)",
+       "title": "Appointment of executor of will",
+       "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+       "kind": "statute",
+       "retrieved": "2026-12-10",
+       "quote": "A testator may appoint in a will one or several persons as an executor of the will."
+      }
+     },
      "summary": "An executor named in the will, who performs the duties the law sets unless the will provides otherwise and who also carries the obligations of an administrator of the estate. A notary authenticates a certificate stating the executor's powers.",
      "group": "estate",
      "stateSpecific": false,
@@ -40942,7 +40972,10 @@
       "eestkoste",
       "eestkostetav"
      ],
-     "nameEn": null,
+     "nameEn": {
+      "en": "Guardian (over an adult)",
+      "basis": "descriptive"
+     },
      "summary": "A court-appointed guardian for an adult permanently unable to understand or direct their actions. One appointment covers both personal and proprietary matters, limited to the functions the court finds necessary, and it is subsidiary to any authorisation already granted.",
      "group": "court",
      "stateSpecific": false,
@@ -54591,7 +54624,19 @@
       "pärandvara",
       "kaaspärijad"
      ],
-     "nameEn": null,
+     "nameEn": {
+      "en": "Successor",
+      "basis": "official",
+      "citation": {
+       "id": "ee-en-pars-4",
+       "cite": "Pärimisseadus § 4(1)",
+       "title": "Transfer of estate to successor",
+       "url": "https://www.riigiteataja.ee/en/akt/520032025009",
+       "kind": "statute",
+       "retrieved": "2026-12-10",
+       "quote": "Upon the opening of a succession, the estate transfers to a successor."
+      }
+     },
      "summary": "The estate transfers to the successor at the opening of the succession. Acceptance is the default: a successor who does not renounce within three months is deemed to have accepted, and co-successors then hold the estate jointly.",
      "group": "estate",
      "stateSpecific": false,
